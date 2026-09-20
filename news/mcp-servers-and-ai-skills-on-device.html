@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Servers and Installable AI Skills, With Approval Still Required | On Device AI</title>
+    <meta name="description" content="On Device AI connects remote MCP servers over HTTPS and installs AI skills that cannot execute code. Tools stay opt-in per conversation, credentials stay in Keychain, approvals stay yours.">
+    <meta name="keywords" content="MCP client Mac, Model Context Protocol iPhone, MCP servers on device AI, installable AI skills, non-executable agent skills, private tool calling, local AI agent tools, MCP tool approval, Streamable HTTP MCP, AI skills without code execution, Agent Profiles, on-device AI automation">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="canonical" href="https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=1.47.0">
+    <link rel="stylesheet" href="../css/news.css?v=3">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="On Device AI">
+    <meta property="og:url" content="https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html">
+    <meta property="og:title" content="MCP Servers and Installable AI Skills, With Approval Still Required">
+    <meta property="og:description" content="Remote MCP tools and installed AI skills extend what your local AI can do. Neither one can execute code, grant itself approval, or read a credential it was not given.">
+    <meta property="og:image" content="https://ondevice-ai.app/images/screenshorts/mac_tool_approve.png">
+    <meta property="og:image:width" content="1824">
+    <meta property="og:image:height" content="1888">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html">
+    <meta name="twitter:title" content="MCP Servers and Installable AI Skills, With Approval Still Required">
+    <meta name="twitter:description" content="On Device AI adds a tool-only MCP client and declarative AI skills. No subprocess launching, no executable hooks, no self-granted approvals.">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/screenshorts/mac_tool_approve.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "MCP Servers and Installable AI Skills, With Approval Still Required",
+      "description": "On Device AI connects remote MCP servers over HTTPS and installs AI skills that cannot execute code. Tools stay opt-in per conversation, credentials stay in Keychain, approvals stay yours.",
+      "datePublished": "2026-09-19",
+      "dateModified": "2026-09-19",
+      "inLanguage": "en",
+      "keywords": ["MCP", "Model Context Protocol", "MCP client", "Streamable HTTP", "installable AI skills", "non-executable skills", "tool calling", "tool approval", "Agent Profiles", "Keychain", "on-device AI", "private AI", "Apple", "iPhone", "iPad", "Mac"],
+      "author": { "@type": "Organization", "name": "On Device AI Team" },
+      "publisher": { "@type": "Organization", "name": "On Device AI", "logo": { "@type": "ImageObject", "url": "https://ondevice-ai.app/images/icon.png" } },
+      "mainEntityOfPage": "https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html",
+      "image": "https://ondevice-ai.app/images/screenshorts/mac_tool_approve.png",
+      "articleSection": "Feature announcement",
+      "isPartOf": { "@type": "Blog", "name": "On Device AI News & Blogs", "url": "https://ondevice-ai.app/news/" },
+      "about": { "@type": "SoftwareApplication", "name": "On Device AI", "applicationCategory": "Productivity", "operatingSystem": "iOS, iPadOS, macOS, visionOS" },
+      "mentions": [
+        { "@type": "Thing", "name": "Model Context Protocol", "sameAs": "https://modelcontextprotocol.io/" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ondevice-ai.app/" },
+        { "@type": "ListItem", "position": 2, "name": "News & Blogs", "item": "https://ondevice-ai.app/news/" },
+        { "@type": "ListItem", "position": 3, "name": "MCP Servers and Installable AI Skills", "item": "https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to connect an MCP server in On Device AI",
+      "description": "Add a remote Model Context Protocol server to On Device AI, test it, and expose one of its tools to a single conversation.",
+      "totalTime": "PT5M",
+      "tool": [{ "@type": "HowToTool", "name": "On Device AI on iPhone, iPad, Mac, or Apple Vision Pro" }],
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Turn on Agent Workflows", "text": "Open Settings, then Tools & Workflows, and turn on Enable Agent Workflows in the first Agent Workflows group. This unlocks Agent Profiles, MCP Servers, and AI Skills on that device." },
+        { "@type": "HowToStep", "position": 2, "name": "Add the server", "text": "Open MCP Servers and enter a name and the server's HTTPS Streamable HTTP endpoint. Add a bearer token or secret header only if the server requires one; it is stored in the Keychain, not in app configuration." },
+        { "@type": "HowToStep", "position": 3, "name": "Test before activating", "text": "Run the explicit connection test. A name is required before the server can be tested or saved, and activation is a separate decision, so a server cannot register tools before you have seen it connect." },
+        { "@type": "HowToStep", "position": 4, "name": "Select individual tools", "text": "Open the tool selector for a conversation, Role, Flow Agent, or Subagents definition and enable only the specific tools you want. Enabling one tool never activates the rest of that server's tools." },
+        { "@type": "HowToStep", "position": 5, "name": "Approve the first call", "text": "When the model calls a newly discovered external tool, review the locally generated preview and approve or decline it. Server-supplied annotations cannot skip this step." }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can On Device AI connect to MCP servers?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. On Device AI includes a tool-only Model Context Protocol client for remote Streamable HTTP servers. Turn on Enable Agent Workflows in Settings > Tools & Workflows, add an HTTPS endpoint under MCP Servers, test the connection, activate the server, and then select individual discovered tools for a conversation, Role, Flow Agent, or Subagents definition." } },
+        { "@type": "Question", "name": "Does On Device AI run local MCP servers as subprocesses?", "acceptedAnswer": { "@type": "Answer", "text": "No. The first release supports remote HTTPS endpoints only. A process command or stdio configuration is rejected with clear guidance and no subprocess is launched. Loopback HTTP can be enabled on macOS only after an explicit warning, and credentials are never forwarded to a different origin through a redirect." } },
+        { "@type": "Question", "name": "Where are MCP credentials stored?", "acceptedAnswer": { "@type": "Answer", "text": "Bearer tokens and secret headers are stored through KeychainManager under the server's stable identity. Secrets are excluded from database configuration rows, logs, exports, approval previews, prompts, model context, and skill packages. Deleting a server closes its connections and removes its Keychain credentials without touching other servers." } },
+        { "@type": "Question", "name": "Can an MCP server approve its own tool calls?", "acceptedAnswer": { "@type": "Answer", "text": "No. Server-provided read-only, destructive, idempotent, and auto-approval annotations are treated as untrusted metadata. Every newly discovered external tool requires approval until a reviewed local policy classifies the sanitized operation, and the locally generated preview is authoritative." } },
+        { "@type": "Question", "name": "What is an installable AI skill in On Device AI?", "acceptedAnswer": { "@type": "Answer", "text": "A skill is a declarative package containing a manifest, a SKILL.md instruction file, optional validated Role, Flow Agent, or Subagents definitions, requested built-in tool identifiers, and bounded read-only resources. The runtime never executes scripts, binaries, shell commands, package hooks, or commands mentioned in the instructions." } },
+        { "@type": "Question", "name": "Can an installed skill enable tools or add credentials by itself?", "acceptedAnswer": { "@type": "Answer", "text": "No. A skill package cannot contain effective credentials, install or activate MCP servers, expand filesystem bookmarks, change subscription state, or grant tool approval. Requested tool identifiers stay declarative and still pass entitlement, scoped selection, and approval checks. Skills are enabled per Agent Profile rather than injected globally." } },
+        { "@type": "Question", "name": "Can the model install a skill from the internet on its own?", "acceptedAnswer": { "@type": "Answer", "text": "No. The first release supports user-initiated local package import, update, disable, and uninstall. Marketplace search, remote cloning, and model-initiated installation are unavailable. If a chat response asks for a repository install, the app declines and points to the supported local import workflow." } }
+      ]
+    }
+    </script>
+    <link rel="alternate" type="application/rss+xml" href="https://ondevice-ai.app/feed.xml">
+</head>
+
+<body class="news-page">
+    <header class="site-header scrolled">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo"><img src="../images/icon.png" alt="On Device AI"><span>On Device AI</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../docs/">Docs</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg></button></li>
+                <li><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="news-main">
+        <article class="container article-main">
+            <header class="article-hero">
+                <span class="news-kicker">Feature announcement</span>
+                <h1>MCP servers and installable AI skills arrive in On Device AI, and neither one can approve itself</h1>
+                <div class="article-meta"><span>On Device AI Team</span><span><time datetime="2026-09-19">September 19, 2026</time></span></div>
+                <p class="article-dek">Two extension points land together: remote Model Context Protocol tools, and skill packages that teach an agent how you work. Both are built on the same assumption, which is that anything arriving from outside the app is untrusted until you say otherwise.</p>
+            </header>
+
+            <div class="article-content">
+                <aside class="article-answer" aria-label="Key takeaway">
+                    <p><strong>On Device AI now supports two new sources of capability.</strong> Remote <strong>MCP servers</strong> add external tools over HTTPS. <strong>Installable AI skills</strong> add reviewed instructions and agent definitions from a local package file. Both live in Settings &gt; Tools &amp; Workflows and stay dormant until you turn on Enable Agent Workflows. Three limits apply to each: no code is ever executed, nothing is enabled or approved on your behalf, and neither one can reach a credential it was not explicitly given.</p>
+                </aside>
+
+                <section>
+                    <h2>The usual way to extend an AI app is also the dangerous way</h2>
+                    <p>The <a href="https://modelcontextprotocol.io/" rel="noopener noreferrer">Model Context Protocol</a> has become the standard way to give an AI assistant access to outside systems, and it works. The common desktop pattern, though, is that the app launches MCP servers as local subprocesses, inheriting your environment variables, your filesystem, and your network, on the strength of a config file you pasted from a README.</p>
+                    <p>Skill and plugin systems tend to follow the same shape. A package arrives, it contains instructions plus an install hook, and running the hook is how the feature works. At that point the security question is no longer "what is this AI allowed to do" but "what did that script do."</p>
+                    <p>The protocol authors are direct about the exposure. The MCP specification's <a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http" rel="noopener noreferrer">Streamable HTTP transport</a> requires servers to validate the <code>Origin</code> header and bind to localhost when running locally, because otherwise a remote web page can reach a local MCP server through DNS rebinding. The separate <a href="https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices" rel="noopener noreferrer">security best practices</a> document catalogues further failure modes, including confused-deputy attacks through proxying servers.</p>
+                    <p>On Device AI exists because people want AI help without shipping their work to someone else's server. Adding a tool system that quietly reopens that hole would defeat the point. So the first release deliberately supports less than the protocol allows.</p>
+                </section>
+
+                <section>
+                    <h2>What the MCP client does and does not do</h2>
+                    <p>MCP support is tool-only. Tools are the part of the protocol with a clear consent story: the model asks to run a named operation with typed arguments, and the app can inspect, gate, and correlate that request. The remaining primitives are not wired up yet.</p>
+                    <table>
+                        <thead>
+                            <tr><th>Capability</th><th>First release</th><th>Reasoning</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Remote Streamable HTTP servers</td><td>Supported over HTTPS</td><td>An endpoint you chose, reachable without granting local process privileges.</td></tr>
+                            <tr><td>stdio / local subprocess servers</td><td>Rejected</td><td>A process command is refused with guidance. No subprocess is launched.</td></tr>
+                            <tr><td>Tool discovery and invocation</td><td>Supported</td><td>Runs through the existing tool registry, approval, and cancellation path.</td></tr>
+                            <tr><td>Prompts, resources, roots, sampling, elicitation</td><td>Not exposed</td><td>Never displayed, fetched, invoked, or injected into model context.</td></tr>
+                            <tr><td>Server <code>instructions</code> from initialization</td><td>Ignored</td><td>A server does not get to write part of your system prompt.</td></tr>
+                            <tr><td>Authentication</td><td>Static bearer token or secret header</td><td>Stored in the Keychain. OAuth flows report as unsupported rather than half-working.</td></tr>
+                            <tr><td>Cleartext HTTP</td><td>macOS loopback only, after a warning</td><td>For servers you run yourself on the same machine.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>A server that advertises tools alongside unsupported capabilities still connects; only its valid tools get registered. A server offering no tools at all shows up in Settings as having nothing available in this release, and your other servers and built-in tools keep working.</p>
+                </section>
+
+                <section>
+                    <h2>Connecting a server, end to end</h2>
+                    <figure class="article-figure article-figure-mobile article-figure-centered">
+                        <img src="../images/screenshorts/iphone_agent_workflows_settings.webp" alt="Tools and Workflows settings in On Device AI on iPhone, showing the Enable Agent Workflows switch above Agent Profiles, MCP Servers, and AI Skills" loading="lazy" width="470" height="1024">
+                        <figcaption>One switch gates all three. Until Enable Agent Workflows is on, MCP Servers, AI Skills, and Agent Profiles do nothing, and the rows describe themselves as optional sources rather than pretending to be required setup.</figcaption>
+                    </figure>
+                    <ol>
+                        <li><strong>Turn on Enable Agent Workflows.</strong>
+                            <p>Open Settings &gt; Tools &amp; Workflows. The first group, Agent Workflows, holds one switch that governs Agent Profiles, MCP Servers, and AI Skills together, with <a href="../docs/tool-calling.html">Tool Operation</a> and the built-in tools below it. The setting is per device. Turning it off later stops new workflow activity without deleting your servers, skills, profiles, schedules, or run history.</p>
+                        </li>
+                        <li><strong>Enter a name and an HTTPS endpoint.</strong>
+                            <p>Add a token or secret header only if the server requires one. Non-secret configuration goes to the database; the secret goes to the Keychain under the server's stable identity.</p>
+                        </li>
+                        <li><strong>Test, then activate.</strong>
+                            <p>A server cannot even be tested until it has a name, and the connection test is separate from activation, so nothing registers tools before you have watched it connect.</p>
+                        </li>
+                        <li><strong>Select individual tools where you want them.</strong>
+                            <p>Discovered tools appear grouped by server in the conversation, <a href="../docs/roles-personas.html">Role</a>, <a href="../docs/chat-flows.html">Flow Agent</a>, and Subagents selectors. If a server exposes three tools and you enable one, the other two stay unavailable to the model.</p>
+                        </li>
+                        <li><strong>Approve the first call.</strong>
+                            <p>A newly discovered external tool requires approval until a reviewed local policy classifies the sanitized operation. You see a preview the app generated, not a description the server wrote about itself.</p>
+                        </li>
+                    </ol>
+                    <figure class="article-figure">
+                        <img src="../images/screenshorts/mac_tool_approve.png" alt="On Device AI tool approval screen on Mac showing the details of a proposed action before it runs" loading="lazy" width="1824" height="1888">
+                        <figcaption>External MCP tools reuse the approval surface built for Calendar and Reminders. The preview is generated locally from the sanitized call, which is why a server cannot make a mutation look harmless.</figcaption>
+                    </figure>
+                </section>
+
+                <section>
+                    <h2>Four details that decide whether this is actually safe</h2>
+                    <p><strong>Annotations do not grant trust.</strong> MCP lets a server tag its tools as read-only, idempotent, destructive, or auto-approvable. On Device AI reads those hints as untrusted metadata. If local policy classifies the sanitized operation as approval-required, approval is required, whatever the server claims about itself.</p>
+                    <p><strong>Results are content, never commands.</strong> Tool output is bounded, sanitized, and converted into ordinary result text. Structured JSON is serialized into that text instead of being handed over as a transport envelope. If a result happens to contain keys shaped like an internal attachment, authorization, or persistence marker, it stays untrusted text; no file read, approval, or control action is resolved from its shape. Images, audio, blob-backed resources, and resource links are reported as unsupported rather than silently downloaded.</p>
+                    <p><strong>Two servers can expose the same tool name without colliding.</strong> Each tool carries a stable internal identity of the form <code>mcp:&lt;serverUUID&gt;:&lt;toolName&gt;</code>, used for persistence, selection, registry lookup, and approval policy. Because model APIs will not accept that string, each execution freezes a separate legal wire name starting with <code>mcp_</code>, limited to 63 characters of ASCII letters, digits, <code>_</code>, and <code>-</code>, with a fixed-width hash appended whenever truncation or a collision could blur two identities. Returned calls map back to the stable identity before any handler runs.</p>
+                    <p><strong>A dead server does not take chat down with it.</strong> The tool catalog is cached, warmed with bounded concurrency, and marked for freshness, so submitting a message never waits on discovery or an unreachable host. Unavailable tools are simply not offered to the model as executable. If a Streamable HTTP session expires mid-flight, signalled by HTTP 404 together with JSON-RPC error <code>-32001</code>, the runtime rebuilds the session and retries at most once for read-only or idempotent work. A mutation is never replayed automatically; it fails recoverably with its original correlation identity so you can decide.</p>
+                </section>
+
+                <section>
+                    <h2>When the tool list is bigger than the model's context</h2>
+                    <p>This problem is specific to running small local models. Ten verbose MCP schemas can eat the context window of a 4B model before your question arrives. The usual workaround is to send everything and hope, or to silently drop tools.</p>
+                    <p>Instead, tool metadata is sanitized and capped per description and per schema, then measured against a budget calculated as a fraction of the execution's effective context window. If the selection overflows and deferral would actually save tokens, eligible tools move behind three app-owned meta-tools, <code>tool_search</code>, <code>tool_inspect</code>, and <code>tool_invoke</code>, and the model receives a bounded discovery listing instead of every schema. Approval-required tools always stay inline where the approval manager can see them. When the required inline set still will not fit, submission fails before inference with guidance to trim the selection, because the alternative is routing a protected call around its own gate.</p>
+                </section>
+
+                <section>
+                    <h2>Installable AI skills: instructions, not executables</h2>
+                    <p>A skill is a package you import from a file. Inside it are a manifest, a <code>SKILL.md</code> instruction body, optional validated Role, Flow Agent, or Subagents definitions, a list of requested built-in tool identifiers, and bounded read-only supporting resources.</p>
+                    <p>What is not inside is a program. The runtime does not execute scripts, binaries, shell commands, or package hooks, and it does not execute commands that the instructions merely mention. If a package contains executable content or asks for command execution, validation rejects or excludes it and no process starts. A skill changes how an agent reasons and what it knows about your conventions. It does not gain a foothold on your machine.</p>
+                    <p>The installer treats every archive as hostile until proven otherwise.</p>
+                    <table>
+                        <thead>
+                            <tr><th>Check</th><th>Behavior</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Absolute paths, parent traversal, symlinks, hard links, case-colliding paths</td><td>Rejected before anything is published</td></tr>
+                            <tr><td>More than 1,000 files or more than 100 MB expanded</td><td>Extraction stops, staging directory removed, installed version untouched</td></tr>
+                            <tr><td>Integrity</td><td>Deterministic SHA-256 hash over the whole directory, re-verified at the destination before commit</td></tr>
+                            <tr><td>Interrupted update</td><td>Rollback and committed-cleanup markers let startup either restore the old tree or keep the verified new one</td></tr>
+                            <tr><td>Files changed outside managed installation</td><td>Hash mismatch marks the skill changed or disabled pending review</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Before anything is published you get a preview: where the package came from, its version and hash, the instructions and resources it contains, the agent definitions it wants to import, the built-in tools it requests, and any conflicts with your existing data. Listing a tool is a request, not a grant. Confirming the install does not enable or approve those tools. If an imported Flow Agent name collides with one you built, the preview offers a rename or a new revision instead of overwriting your work, and a later skill update will not replace a definition you have edited just because the package version is newer.</p>
+                </section>
+
+                <section>
+                    <h2>Skills are enabled per agent, and loaded only when needed</h2>
+                    <p>Installing a skill adds it to a catalog. It does not inject anything anywhere. Skills become active only when you enable them on a specific <strong>Agent Profile</strong>, which is the durable object that ties one Role, Flow Agent, or Subagents definition to model defaults, a tool allowlist, a workspace scope, and a schedule.</p>
+                    <p>At run time the profile freezes its revision, its enabled skill versions, and content-addressed references to their files. The prompt then carries app safety and tool policy first, the selected agent definition next, and a short attributed listing of available skills after that, in the order you chose. Your task stays your own input. If that listing would exceed its share of the context window, it degrades deterministically from full metadata to trimmed metadata to names only, rather than failing a run because the descriptions were wordy.</p>
+                    <p>Full instruction bodies are pulled on demand. Two internal meta-tools, <code>skill_load</code> and <code>skill_read</code>, fetch one skill's frozen instructions or one of its manifest-declared text resources, inside per-call and per-execution byte budgets. They exist only for executions that have enabled skills, never appear in ordinary tool selectors, and consume normal tool-loop limits. The important guarantee is what loading does not do: reading a skill's instructions never widens the frozen tool allowlist, entitlement, approval policy, workspace, credential access, or filesystem scope. Undeclared files in the package stay installed for provenance and stay invisible to the model.</p>
+                    <p>The boundary list is short and absolute. A skill cannot carry working credentials, install or activate an MCP server, expand a filesystem bookmark, change subscription state, or grant tool approval. If validation finds a secret or an MCP activation payload, it strips or rejects it and the Keychain is left alone.</p>
+                </section>
+
+                <section>
+                    <h2>Deliberately missing, for now</h2>
+                    <ul>
+                        <li><strong>No skill marketplace.</strong> Import, update, disable, and uninstall are local and user-initiated. Remote cloning and search wait until the trust model for them is specified.</li>
+                        <li><strong>The model cannot install anything.</strong> If a response asks for a repository install, the app declines and points at the local import flow.</li>
+                        <li><strong>No OAuth.</strong> A server needing browser authorization reports that mode as unsupported. No callback listener opens and no partial authorization state is saved.</li>
+                        <li><strong>No stdio servers.</strong> Which rules out a large share of published MCP servers today. That is a real cost, accepted on purpose.</li>
+                        <li><strong>Background discovery never interrupts you.</strong> Catalog warming at launch will not raise a Keychain prompt; a credential needing interaction leaves the previous catalog in place until you act.</li>
+                        <li><strong>Schedules are not a server.</strong> Agent schedules run only while the app and the resources they need are available. On a phone, that is a real constraint, and the settings screen says so rather than implying cron-like reliability.</li>
+                        <li><strong>A run cannot widen its own boundaries.</strong> An Agent Profile run cannot create schedules, write persistent memory, open new MCP connections, or grant itself workspace permissions. It follows the same tool selection and approval requirements as an ordinary chat.</li>
+                    </ul>
+                    <p>One caveat belongs here rather than in a footnote: a tool you approve receives the arguments you approved. Choosing to trust a server is a real decision, and no amount of local policy substitutes for picking endpoints you have reason to trust.</p>
+                </section>
+
+                <section>
+                    <h2>Why the restraint is the feature</h2>
+                    <p>Most AI tool ecosystems ask for trust in a single step: paste this config, run this installer, and the assistant gains a capability. The trade is invisible because nothing appears to happen.</p>
+                    <p>On Device AI already refuses the easy version of that bargain elsewhere. There is <a href="only-ai-app-collects-zero-data.html">no analytics and no account</a>, local models are the default, and cloud providers stay off until you configure them. External tools and imported skills are the first features that genuinely could have undermined that stance. Keeping approval authoritative, keeping secrets in the Keychain, keeping skill packages declarative, and keeping every tool opt-in per conversation is what lets the app take on outside capability without becoming a different kind of product.</p>
+                    <p>The practical result is that your <a href="../use-cases/multi-agent-ai-local-device.html">local agents</a> can now reach a ticket tracker, an internal search endpoint, or a company knowledge service, and follow the working conventions you packaged as a skill, while the sensitive reasoning stays on your own hardware and every consequential action still waits for you.</p>
+                </section>
+
+                <section class="article-faq" aria-label="Frequently asked questions">
+                    <h2>Frequently asked questions</h2>
+                    <h3>Can On Device AI connect to MCP servers?</h3>
+                    <p>Yes. It includes a tool-only Model Context Protocol client for remote Streamable HTTP servers. Turn on Enable Agent Workflows in Settings &gt; Tools &amp; Workflows, add an HTTPS endpoint under MCP Servers, test the connection, activate the server, then select individual discovered tools for a conversation, Role, Flow Agent, or Subagents definition.</p>
+                    <h3>Does On Device AI run local MCP servers as subprocesses?</h3>
+                    <p>No. The first release is remote HTTPS only. A process command or stdio configuration is rejected with clear guidance and no subprocess is launched. Loopback HTTP can be enabled on macOS after an explicit warning, and credentials are never forwarded to a different origin through a redirect.</p>
+                    <h3>Where are MCP credentials stored?</h3>
+                    <p>Bearer tokens and secret headers live in the Keychain under the server's stable identity. They are excluded from database configuration rows, logs, exports, approval previews, prompts, model context, and skill packages. Deleting a server closes its connections and removes its credentials without affecting other servers.</p>
+                    <h3>Can an MCP server approve its own tool calls?</h3>
+                    <p>No. Read-only, destructive, idempotent, and auto-approval annotations are untrusted metadata. Every newly discovered external tool requires approval until a reviewed local policy classifies the sanitized operation, and the locally generated preview is authoritative.</p>
+                    <h3>What is an installable AI skill?</h3>
+                    <p>A declarative package containing a manifest, a <code>SKILL.md</code> instruction file, optional validated Role, Flow Agent, or Subagents definitions, requested built-in tool identifiers, and bounded read-only resources. The runtime never executes scripts, binaries, shell commands, package hooks, or commands mentioned in the instructions.</p>
+                    <h3>Can an installed skill enable tools or add credentials by itself?</h3>
+                    <p>No. A skill cannot contain effective credentials, install or activate MCP servers, expand filesystem bookmarks, change subscription state, or grant approval. Requested tool identifiers stay declarative and still pass entitlement, scoped selection, and approval checks. Skills are enabled per Agent Profile rather than injected globally.</p>
+                    <h3>Can the model install a skill from the internet on its own?</h3>
+                    <p>No. Import, update, disable, and uninstall are local and user-initiated. Marketplace search, remote cloning, and model-initiated installation are unavailable. A chat response asking for a repository install is declined and redirected to local import.</p>
+                </section>
+
+                <aside class="article-cta" aria-label="Try it">
+                    <p>On Device AI runs local models on iPhone, iPad, Mac, and Apple Vision Pro. Private by default, no account required.</p>
+                    <p><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download On Device AI</a></p>
+                </aside>
+
+                <div class="article-signpost"><a href="index.html">← Back to News &amp; Blogs</a><a href="../docs/tool-calling.html">Tool calling guide →</a><a href="meet-your-ai-dream-team-subagent-delegation-parallel-workflows.html">How agents divide work →</a></div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <ul class="footer-links">
+                <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
+                <li><a href="../pages/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="../docs/">Documentation</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+            <p class="footer-copy">&copy; 2026 OnDevice-AI App.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

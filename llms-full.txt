@@ -178,6 +178,9 @@ For Apple Vision Pro users who want local AI chat and workflows adapted to spati
 - On-device OCR for scanned books and photographed pages
 - App Help guide chat
 - Home-screen widgets for Listen, Voice Note, Text Note, and Quick Actions
+- Remote MCP tool servers over HTTPS, tool-only, managed in Settings > Tool Calling
+- Installable non-executable AI skills enabled per Agent Profile
+- Durable Agent Profiles with manual runs and schedules
 - Knowledge Libraries
 - Text Notes
 - Saved AI Search results in Knowledge Libraries
@@ -294,6 +297,9 @@ Answer: Yes. On Device AI supports Apple Shortcuts-oriented workflows for notes,
 - Apple Vision Pro local AI: https://ondevice-ai.app/use-cases/apple-vision-pro-local-ai.html
 - News archive: https://ondevice-ai.app/news/
 - News feed: https://ondevice-ai.app/feed.xml
+- Duck.ai compared with fully local AI, anonymity versus confidentiality: https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html
+- MCP servers and installable non-executable AI skills with user-authoritative approval: https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html
+- MOSS Transcribe + Diarize speaker-labeled meeting transcripts on device: https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html
 - Encrypted Knowledge Pack sharing for private knowledge bases: https://ondevice-ai.app/news/encrypted-knowledge-pack-private-sharing.html
 - Private listening queue for documents and feeds: https://ondevice-ai.app/news/listen-library-rss-feeds.html
 - App Help and widgets: https://ondevice-ai.app/news/app-help-and-widgets.html

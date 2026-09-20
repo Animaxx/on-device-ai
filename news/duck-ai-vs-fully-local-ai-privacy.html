@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duck.ai vs Fully Local AI: Anonymous Is Not the Same as Private | On Device AI</title>
+    <meta name="description" content="Duck.ai anonymizes your prompts and forwards them to ChatGPT and Claude. On Device AI runs the model on your hardware. The honest difference, including retention exceptions, usage limits, and where local loses.">
+    <meta name="keywords" content="duck.ai privacy, duck.ai vs local AI, is duck.ai private, duck.ai usage limits, duck.ai data retention, fully local AI chat, private AI without cloud, on device AI alternative, anonymized AI proxy, offline AI chat Mac, local LLM privacy, run gpt-oss-120b locally">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="canonical" href="https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css?v=1.47.0">
+    <link rel="stylesheet" href="../css/news.css?v=3">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="On Device AI">
+    <meta property="og:url" content="https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html">
+    <meta property="og:title" content="Duck.ai vs Fully Local AI: Anonymous Is Not the Same as Private">
+    <meta property="og:description" content="An anonymized proxy hides who is asking. Local inference means nothing was sent. Two real privacy models, compared honestly, with the cases where each one wins.">
+    <meta property="og:image" content="https://ondevice-ai.app/images/hero_ecosystem.webp">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="640">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html">
+    <meta name="twitter:title" content="Duck.ai vs Fully Local AI: Anonymous Is Not the Same as Private">
+    <meta name="twitter:description" content="Duck.ai strips your identity and forwards the prompt to OpenAI or Anthropic. Local inference never sends it. When each approach is the right one.">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/hero_ecosystem.webp">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Duck.ai vs Fully Local AI: Anonymous Is Not the Same as Private",
+      "description": "Duck.ai anonymizes your prompts and forwards them to OpenAI and Anthropic. On Device AI runs the model on your hardware. The honest difference, and when each one is the right choice.",
+      "datePublished": "2026-09-19",
+      "dateModified": "2026-09-19",
+      "inLanguage": "en",
+      "keywords": ["Duck.ai", "DuckDuckGo", "privacy", "anonymization", "local AI", "on-device AI", "local LLM", "AI proxy", "Zero Data Retention", "confidentiality", "offline AI", "Apple"],
+      "author": { "@type": "Organization", "name": "On Device AI Team" },
+      "publisher": { "@type": "Organization", "name": "On Device AI", "logo": { "@type": "ImageObject", "url": "https://ondevice-ai.app/images/icon.png" } },
+      "mainEntityOfPage": "https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html",
+      "image": "https://ondevice-ai.app/images/hero_ecosystem.webp",
+      "articleSection": "Comparison",
+      "isPartOf": { "@type": "Blog", "name": "On Device AI News & Blogs", "url": "https://ondevice-ai.app/news/" },
+      "about": { "@type": "SoftwareApplication", "name": "On Device AI", "applicationCategory": "Productivity", "operatingSystem": "iOS, iPadOS, macOS, visionOS" },
+      "mentions": [
+        { "@type": "Organization", "name": "DuckDuckGo", "sameAs": "https://duckduckgo.com/" },
+        { "@type": "Thing", "name": "Duck.ai", "sameAs": "https://duck.ai/" }
+      ],
+      "citation": [
+        "https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy",
+        "https://duckduckgo.com/duckduckgo-help-pages/what-information-does-duckai-share-with-model-providers",
+        "https://duckduckgo.com/duckai/privacy-terms",
+        "https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits",
+        "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/how-much-does-duckduckgo-cost",
+        "https://cdn.openai.com/pdf/openai-law-enforcement-policy-v.2025-12.pdf"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ondevice-ai.app/" },
+        { "@type": "ListItem", "position": 2, "name": "News & Blogs", "item": "https://ondevice-ai.app/news/" },
+        { "@type": "ListItem", "position": 3, "name": "Duck.ai vs Fully Local AI", "item": "https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Duck.ai private?", "acceptedAnswer": { "@type": "Answer", "text": "Duck.ai is private in a specific and meaningful sense: DuckDuckGo removes metadata such as your IP address before calling the model, so requests to Anthropic, OpenAI, Mistral, Azure, and Tinfoil appear to come from DuckDuckGo rather than from you, and contractual agreements prohibit those providers from training on your conversations. What it does not do is keep your text on your device. The prompt itself is still transmitted to a third-party model provider, so Duck.ai delivers anonymity rather than confidentiality." } },
+        { "@type": "Question", "name": "Does Duck.ai run AI models locally on my device?", "acceptedAnswer": { "@type": "Answer", "text": "No. Duck.ai is a front end to hosted models. Inference runs on model providers' servers, including OpenAI, Anthropic, and Mistral through together.ai, with two open models hosted by Tinfoil inside a Trusted Execution Environment. Chat history can be stored locally in your browser, but the model itself never runs on your device, so Duck.ai cannot work without a network connection." } },
+        { "@type": "Question", "name": "What is the difference between anonymity and confidentiality in AI chat?", "acceptedAnswer": { "@type": "Answer", "text": "Anonymity means a third party receives your content but cannot tell it came from you. Confidentiality means the third party never receives the content at all. An anonymizing proxy such as Duck.ai provides the first. Local inference, where the model runs on your own hardware, provides the second. If the sensitive part of your question is the content itself, such as a patient note, an unreleased financial model, or a client's name, anonymity does not protect it." } },
+        { "@type": "Question", "name": "Can On Device AI work with no internet connection?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, once a local model is downloaded. On Device AI runs GGUF and MLX models directly on iPhone, iPad, Mac, and Apple Vision Pro, so chat, document questions, transcription, and text-to-speech continue in airplane mode, on a segregated network, or in a facility with no connectivity. Duck.ai requires a live connection for every message because the model is remote." } },
+        { "@type": "Question", "name": "Which is more private, Duck.ai or running an AI model locally?", "acceptedAnswer": { "@type": "Answer", "text": "Running the model locally is more private, because the prompt is never transmitted. Duck.ai anonymizes the request and sends it to ChatGPT, Claude, or another hosted model, so the provider receives your text but cannot tie it to you. A local model on your iPhone, iPad, Mac, or Apple Vision Pro produces no request at all, which means there is no provider retention window, no contractual exception for legal compliance or abuse, and no network requirement. Any cloud option, in any app including On Device AI's optional providers, is a different arrangement and should be judged on its own terms." } },
+        { "@type": "Question", "name": "Does Duck.ai delete my prompt after one hour?", "acceptedAnswer": { "@type": "Answer", "text": "Not as an absolute guarantee. DuckDuckGo documents that OpenAI and Anthropic may hold chats in short-term memory for up to one hour for prompt caching, never written to disk, and separately records that Anthropic chats may be retained where required by law or as necessary to combat malicious use. The Duck.ai Privacy Policy describes the provider agreements as requiring deletion once no longer necessary, at most within 30 days, with limited exceptions for safety and legal compliance. Zero Data Retention is therefore a contractual default with documented exceptions rather than a technical impossibility. For comparison, OpenAI's law enforcement policy says it preserves data for up to 90 days on a valid 18 U.S.C. 2703(f) preservation request, extendable by another 90 days." } },
+        { "@type": "Question", "name": "Is Duck.ai free, and does it limit how much you can use it?", "acceptedAnswer": { "@type": "Answer", "text": "Duck.ai is free to use but has a daily usage limit. DuckDuckGo subscribers receive higher daily and weekly limits, with the Pro plan providing twice the limits of Plus, and DuckDuckGo does not publish exact message counts because each model has a different cost per prompt. There is no way to buy extra usage without a subscription, and the strongest models sit behind the paid plans at $9.99 per month for Plus and $19.99 per month for Pro. On Device AI gates features rather than conversations: there is no daily or weekly message quota, because local inference is not billed per token." } },
+        { "@type": "Question", "name": "Can I run the same open models Duck.ai uses, locally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes for gpt-oss-120b, which is in On Device AI's catalog of 212 models alongside 70B-class Llama, Qwen, and DeepSeek options and the Gemma family. Duck.ai routes two open-weight models through Tinfoil's Trusted Execution Environment, which is a genuine technical control, but open weights can simply be run on your own hardware. On a Mac with enough unified memory there is then no proxy, no enclave, no provider agreement, and no network dependency involved." } },
+        { "@type": "Question", "name": "When is Duck.ai the better choice?", "acceptedAnswer": { "@type": "Answer", "text": "When you want frontier-model quality for free, with nothing installed, and the content is not confidential. General knowledge questions, drafting, brainstorming, and code snippets that contain no proprietary material all fit. An iPhone-sized local model cannot match the largest hosted models on hard reasoning, though an Apple silicon Mac with generous memory runs 70B-class models and closes much of that gap." } },
+        { "@type": "Question", "name": "When does fully local AI matter more?", "acceptedAnswer": { "@type": "Answer", "text": "When the content is the secret, when an obligation such as a client agreement, medical duty, or export rule constrains where data may travel, when you need the workflow to keep functioning offline, or when you need today's guarantee to still hold in five years regardless of any company's future policy, ownership, or contract terms." } }
+      ]
+    }
+    </script>
+    <link rel="alternate" type="application/rss+xml" href="https://ondevice-ai.app/feed.xml">
+</head>
+
+<body class="news-page">
+    <header class="site-header scrolled">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo"><img src="../images/icon.png" alt="On Device AI"><span>On Device AI</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../docs/">Docs</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg></button></li>
+                <li><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="news-main">
+        <article class="container article-main">
+            <header class="article-hero">
+                <span class="news-kicker">Comparison</span>
+                <h1>Anonymous is not the same as private: Duck.ai and fully local AI solve different problems</h1>
+                <div class="article-meta"><span>On Device AI Team</span><span><time datetime="2026-09-19">September 19, 2026</time></span></div>
+                <p class="article-dek">Duck.ai is one of the better privacy stories in hosted AI, and it is not the same thing as running the model yourself. The distinction is architectural, it is easy to state precisely, and it decides which tool belongs on which kind of work.</p>
+            </header>
+
+            <div class="article-content">
+                <aside class="article-answer" aria-label="Key takeaway">
+                    <p><strong>Duck.ai removes your identity from a request and forwards the text to ChatGPT, Claude, or another hosted model.</strong> On Device AI runs the model on your own hardware, so there is no request. Both are legitimate privacy designs, but they protect different things: an anonymizing proxy gives you <strong>anonymity</strong>, meaning OpenAI or Anthropic cannot tell the prompt came from you. Local inference gives you <strong>confidentiality</strong>, meaning they never receive the prompt. If the sensitive part is <em>who is asking</em>, anonymity is enough. If the sensitive part is <em>what the text says</em>, only local processing helps.</p>
+                </aside>
+
+                <section>
+                    <h2>What Duck.ai actually gets right</h2>
+                    <p>Start with credit, because it is deserved. Duck.ai is materially more private than opening ChatGPT or Claude directly, and DuckDuckGo documents its arrangement in unusual detail.</p>
+                    <p>According to DuckDuckGo's <a href="https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy" rel="noopener noreferrer">Duck.ai privacy help page</a>, metadata containing personal information such as your IP address is removed before the model provider is prompted, so requests to Anthropic, OpenAI, Mistral, Azure, and Tinfoil "appear as though they are coming from DuckDuckGo rather than individual users." Every provider agrees to Zero Data Retention, to never train on Duck.ai conversations, and to not share the data with third parties for their own commercial purposes. No account is required. Chats are stored locally by default, and the optional Sync &amp; Backup feature is end-to-end encrypted with the key held only on your devices, per the <a href="https://duckduckgo.com/duckai/privacy-terms" rel="noopener noreferrer">Duck.ai privacy policy</a>.</p>
+                    <p>DuckDuckGo also publishes its exceptions rather than hiding them, which is worth more than most privacy marketing. We will come back to those exceptions, because they matter.</p>
+                    <p>What Duck.ai is, mechanically, is a polished front door to other companies' models. The models you reach are ChatGPT models from OpenAI, Claude models from Anthropic, Mistral through together.ai, and a couple of open-weight models hosted by Tinfoil. If you want that kind of access without an account and without being profiled, Duck.ai is a genuinely good answer. This article is not an argument that it is bad. It argues that it answers a different question than the one some people think they are asking.</p>
+                </section>
+
+                <section>
+                    <h2>The distinction: who is asking, versus what was asked</h2>
+                    <p>Every privacy design protects something specific. Naming it precisely is the whole exercise.</p>
+                    <p>An anonymizing proxy breaks the link between a request and a person. OpenAI receives your words but sees DuckDuckGo's infrastructure, not your IP, not an account, not a stable identifier. For an enormous class of questions, that is exactly right. Nobody needs to know which human asked how to deglaze a pan or what a Kubernetes sidecar is.</p>
+                    <p>Local inference removes the request. The text is turned into tokens by a model file sitting in your device's storage, and the answer is computed by your own processor. There is no recipient to trust, no contract to honor, no retention window to reason about.</p>
+                    <p>Now consider what happens when the content itself is the sensitive part. A therapist's session note, a merger memo naming both parties, an unreleased product spec, a patient's history, a client's settlement position, source code under NDA. Stripping your IP address from that text does not make it less confidential. It arrives at a third-party server intact, readable, and complete. The only thing anonymity changed is that the provider cannot tell which of Duck.ai's users sent it.</p>
+                    <p>This is why "we never train on your data" and "we don't log your chats," both true and both valuable, do not resolve the question for regulated or contractual work. The obligation in a medical, legal, or client agreement is usually about <em>disclosure to a third party</em>, not about training. Transmission is the event that matters.</p>
+                </section>
+
+                <section>
+                    <h2>Privacy by policy and privacy by architecture</h2>
+                    <p>Here is the clearest way to compare the two designs. Ask what would have to go wrong for your content to be exposed.</p>
+                    <p>With a proxy, the guarantee rests on a chain: DuckDuckGo strips the metadata correctly, the provider honors the Zero Data Retention contract, the caching window behaves as documented, the legal-retention exception is not triggered, and every one of those arrangements stays in place in the future. There is no reason today to think any link is broken. But the protection is a set of promises by organizations, and promises are subject to renegotiation, acquisition, subpoena, breach, and policy revision.</p>
+                    <p>With local inference, the guarantee rests on a fact: the bytes did not leave. There is no contract to honor because there is no counterparty. An acquisition cannot change it retroactively. A subpoena to a model provider cannot produce what was never sent. Five years from now, on a device with no network, the same file still opens.</p>
+                    <p>That is the real axis. Not "trustworthy company versus untrustworthy company," but <strong>privacy by policy versus privacy by architecture</strong>. Policy-based privacy can be excellent, and Duck.ai's is. Architectural privacy is simply a different category of claim, because it does not depend on anyone's continued good behavior.</p>
+                </section>
+
+                <section>
+                    <h2>"Up to one hour" is not a one-hour guarantee</h2>
+                    <p>This is where the policy-based nature of the protection becomes concrete, and it is worth reading DuckDuckGo's two documents side by side.</p>
+                    <p>The provider table on the <a href="https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy" rel="noopener noreferrer">Duck.ai privacy help page</a> says OpenAI and Anthropic may hold chats in short-term memory for up to one hour for prompt caching, "never written to disk." Many readers stop there and conclude the prompt ceases to exist after sixty minutes. The same table also records, for Anthropic, that chats "may be retained where required by law or as necessary to combat malicious use."</p>
+                    <p>Then compare the binding <a href="https://duckduckgo.com/duckai/privacy-terms" rel="noopener noreferrer">Duck.ai Privacy Policy</a>, which describes the agreements as requiring providers to delete everything "once it is no longer necessary to provide Outputs (at most within 30 days, with limited exceptions for safety and legal compliance)."</p>
+                    <p>So the outer bound in the policy document is thirty days, not one hour, and both documents preserve explicit exceptions for legal compliance and abuse. These are not contradictions or gotchas. They are the normal shape of a contractual arrangement, and DuckDuckGo deserves credit for writing them down. But they do mean the one-hour figure describes ordinary caching behavior rather than a guaranteed maximum lifetime for your text.</p>
+                    <p>What can a legal exception look like in practice? OpenAI's published <a href="https://cdn.openai.com/pdf/openai-law-enforcement-policy-v.2025-12.pdf" rel="noopener noreferrer">law enforcement policy</a> states that on a valid preservation request under <a href="https://uscode.house.gov/view.xhtml?req=(title:18%20section:2703%20edition:prelim)" rel="noopener noreferrer">18 U.S.C. §2703(f)</a> it will preserve user data for up to 90 days, extendable by a further 90 days, and notes that absent such a request those records may not be retained in the normal course of business. The statute sets the same 90-plus-90 structure. A preservation obligation does not care what a caching window says.</p>
+                    <p>In fairness, there is a real limit on how much that matters here. Because Duck.ai proxies requests and strips identifying metadata, a provider ordinarily cannot tell which person sent a given prompt, so "produce this individual's Duck.ai chats" is not a straightforward demand to satisfy. The anonymization genuinely blunts the risk. The point is narrower and still important: <strong>Zero Data Retention means a contractual default with documented exceptions, not a technical impossibility.</strong> A local model has no exception surface at all, because there is no second party holding anything to preserve.</p>
+                </section>
+
+                <section>
+                    <h2>Free, with a meter</h2>
+                    <p>"Free" deserves an asterisk on both sides, so here are both.</p>
+                    <p>DuckDuckGo's help pages state plainly that <a href="https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits" rel="noopener noreferrer">Duck.ai is free to use but has a daily limit on usage</a>, that subscribers get higher daily and weekly limits, and that Pro subscribers get twice the limits of Plus. DuckDuckGo does not publish an exact message count, explaining that each model has a different cost per prompt, and there is no way to buy additional usage without a subscription. The stronger models sit behind the paid tiers: the <a href="https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/how-much-does-duckduckgo-cost" rel="noopener noreferrer">Plus plan is $9.99 per month and Pro is $19.99 per month</a>, both bundled with a VPN and identity services rather than sold as an AI-only plan.</p>
+                    <p>On Device AI also has a paid tier, and it also has limits. The difference is what gets limited. Pro unlocks <em>capabilities</em>, such as certain speech models and advanced workflow features. It does not meter your conversations. There is no daily message allowance, no weekly cap, no reset at midnight UTC, and no tier that buys you more turns, because nobody is paying per token for inference that runs on your own processor. The ceiling on a local model is your hardware and your patience, and it applies equally at 3 a.m. on a plane.</p>
+                    <p>One more limit worth knowing, and it is in Duck.ai's own Terms of Service rather than its privacy policy: use in regulated areas is prohibited, including "providing legal, financial, or medical advice or services," along with employment, housing, creditworthiness, educational admissions, and government decision-making. Automated querying is also prohibited, and there is no API. Read that list next to the list of people who care most about confidentiality, and the overlap is nearly total. A model running on your own Mac imposes no usage policy on your profession.</p>
+                </section>
+
+                <section>
+                    <h2>The open-weight case: you can just run it yourself</h2>
+                    <p>Duck.ai's most privacy-protective option routes two open-weight models through Tinfoil, and DuckDuckGo says a Trusted Execution Environment prevents Tinfoil from seeing the prompt. That is a real technical control, stronger than a contract, and it would be unfair to describe it as mere paperwork.</p>
+                    <p>It is also, for those particular models, unnecessary. Open weights are open. <strong>gpt-oss-120b is in On Device AI's own catalog</strong>, alongside 70B-class models from the Llama, Qwen, and DeepSeek families and the Gemma family at several sizes. On a Mac with enough unified memory you can run that same open model yourself, in which case there is no proxy, no enclave, no attestation chain, no provider agreement, and no network dependency to reason about. The protection stops being a design you have to evaluate and becomes a fact about where the computation happened.</p>
+                    <p>That is the cleanest illustration of the whole distinction. For closed models such as ChatGPT and Claude, a proxy plus contracts is the best available arrangement, and Duck.ai implements it about as well as anyone. For open models, the arrangement is optional, because you can hold the weights.</p>
+                </section>
+
+                <section>
+                    <h2>Side by side</h2>
+                    <table>
+                        <thead>
+                            <tr><th>Question</th><th>Duck.ai</th><th>On Device AI, local model</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Where does inference run?</td><td>ChatGPT, Claude, and Mistral on their providers' servers; two open models at Tinfoil</td><td>Your iPhone, iPad, Mac, or Apple Vision Pro</td></tr>
+                            <tr><td>Does your prompt text leave the device?</td><td>Yes, anonymized</td><td>No</td></tr>
+                            <tr><td>Who must be trusted?</td><td>DuckDuckGo plus the selected model provider, under contract</td><td>No one, for the local path</td></tr>
+                            <tr><td>What is removed?</td><td>IP address and personal metadata; timezone, date, region and, if you opt in, city-level location are shared</td><td>Nothing is transmitted to remove</td></tr>
+                            <tr><td>Works with no network?</td><td>No</td><td>Yes, after the model is downloaded</td></tr>
+                            <tr><td>Account required?</td><td>No</td><td>No</td></tr>
+                            <tr><td>Usage limits</td><td>Daily limit on the free tier; higher daily and weekly limits on Plus ($9.99/mo) and Pro ($19.99/mo); exact message counts not published</td><td>No message, daily, or weekly quota; Pro unlocks features, not turns</td></tr>
+                            <tr><td>Best models</td><td>Top models, including Claude Opus, require the paid plans</td><td>Every catalog model is available to download; your memory decides what runs</td></tr>
+                            <tr><td>Model choice</td><td>A curated list chosen by DuckDuckGo</td><td>212 catalog models including gpt-oss-120b and 70B-class options, plus your own GGUF and MLX imports</td></tr>
+                            <tr><td>Retention exposure</td><td>Documented as up to one hour of prompt caching, with the policy allowing at most 30 days and exceptions for legal compliance and abuse</td><td>None off-device</td></tr>
+                            <tr><td>Usage restrictions</td><td>Terms prohibit regulated-area use, including legal, financial, and medical advice or services; no API</td><td>No usage policy governs what you do with a local model</td></tr>
+                            <tr><td>Files, documents, and audio</td><td>Chat-centric, with server-side processing</td><td>Documents, transcripts, and recordings processed and indexed locally</td></tr>
+                            <tr><td>Durability of the guarantee</td><td>As long as the contracts and policies hold</td><td>Permanent, because it is a property of where the computation happened</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <figure class="article-figure">
+                    <img src="../images/screenshorts/mac_voice_note_moss_summary.webp" alt="On Device AI chat on Mac answering with a local model, with the model name and context window shown in the header" loading="lazy" width="1600" height="1514">
+                    <figcaption>The model name and context window sit in the header because the model is a file on this Mac. Nothing in this exchange required a network connection.</figcaption>
+                </figure>
+
+                <section>
+                    <h2>Where local genuinely loses</h2>
+                    <p>A comparison that only flatters the author is not worth reading, so here is the other side.</p>
+                    <ul>
+                        <li><strong>Raw capability on a phone.</strong> An iPhone runs models in the roughly 1B to 8B range comfortably. Those are useful for summarizing, rewriting, extraction, and ordinary questions, and they will not match a frontier model on hard multi-step reasoning.</li>
+                        <li><strong>The Mac picture is different.</strong> This is where the comparison usually gets misrepresented, including by people arguing our side. An Apple silicon Mac with generous unified memory runs 24B and 27B models easily, 70B-class models from the Llama, Qwen, and DeepSeek families, and at the top end gpt-oss-120b at about 63 GB. That is not phone-grade AI; it is a serious workstation model running with no network. The honest statement is that the gap narrows sharply with memory rather than disappearing.</li>
+                        <li><strong>Setup cost.</strong> Local models are downloads measured in gigabytes and you have to choose one. Duck.ai is a URL.</li>
+                        <li><strong>Speed.</strong> A datacenter GPU is faster than a laptop, and sustained generation on a phone uses battery.</li>
+                        <li><strong>Freshness.</strong> A local model's knowledge is frozen at training time. Web search and document retrieval exist for that reason, but it is a real difference.</li>
+                    </ul>
+                    <p>Anyone claiming a 4B phone model replaces a frontier model for every task is selling something. So is anyone implying local AI means only 4B phone models. The useful question is not which side wins, but which material belongs where, and what your hardware can actually hold.</p>
+                </section>
+
+                <section>
+                    <h2>An honest note about our own cloud providers</h2>
+                    <p>On Device AI supports optional cloud providers, including OpenAI, Anthropic, Google, and OpenAI-compatible endpoints. They are off by default and require you to add your own key.</p>
+                    <p>When you do turn one on, that path is <em>not</em> more private than Duck.ai. It is less anonymous. Your request goes directly from your device to the provider, carrying your own API key and your own IP address, which identifies you far more precisely than a shared proxy does. Duck.ai's architecture is the better one for anonymous access to a hosted frontier model, and we would rather say so than pretend our cloud toggle is something it is not.</p>
+                    <p>The claim we do make is narrower and, we think, more useful: the <em>default and primary</em> path in On Device AI is local, and the local path is confidential by construction. Cloud is an escape hatch you open deliberately, per conversation, with your own credentials.</p>
+                </section>
+
+                <section>
+                    <h2>A practical division of labour</h2>
+                    <p>Most people are best served by using both, sorted by what the text contains rather than by brand loyalty.</p>
+                    <p><strong>An anonymized proxy is a fine default for:</strong> general knowledge, explanations, brainstorming, public-domain code, travel planning, anything you would be comfortable posting in a public forum with your name removed.</p>
+                    <p><strong>Keep it local when the material is:</strong></p>
+                    <ul>
+                        <li>Covered by an obligation, such as client confidentiality, medical duty, legal privilege, or an export control.</li>
+                        <li>Unreleased or competitively sensitive: roadmaps, pricing, financial models, acquisition discussions.</li>
+                        <li>Personal to someone who did not consent, such as a recorded meeting containing other people's voices, or notes about a family member's health.</li>
+                        <li>Needed offline, in a facility, on a plane, or on an air-gapped machine.</li>
+                        <li>Something you will need to attest about later. "It never left the device" is a statement you can defend in an audit. "Their contract says they delete it" is a statement about someone else.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>What running it locally actually gets you</h2>
+                    <p>On Device AI is built around the second column of that table. It runs 212 catalog models through llama.cpp and MLX, plus your own GGUF and MLX imports, on iPhone, iPad, Mac, and Apple Vision Pro, with no account, no analytics, and <a href="only-ai-app-collects-zero-data.html">no telemetry</a>. Small models for a phone, 70B-class and larger for a Mac with the memory to hold them.</p>
+                    <p>The consequence shows up in the workflows, not just the chat box. <a href="../docs/knowledge-libraries.html">Knowledge Libraries</a> index your PDFs and notes with local embeddings, so document questions are answered without uploading the document. <a href="../docs/voice-notes.html">Voice Notes</a> transcribes meetings on the device, including <a href="moss-transcribe-diarize-meeting-transcription.html">speaker-labeled transcripts</a>, which matters because a recording contains other people who never agreed to a third party's terms of service. <a href="../docs/text-to-speech.html">Text-to-speech</a>, OCR, and web-page extraction all follow the same rule. And when you do extend the app with external tools, <a href="mcp-servers-and-ai-skills-on-device.html">MCP servers and installed skills</a> still route every consequential action through your approval.</p>
+                    <p>None of that makes Duck.ai a bad product. It makes the two products answers to different questions. Duck.ai asks how to use somebody else's model without being identified. On Device AI asks how to get the work done without sending it anywhere at all.</p>
+                </section>
+
+                <section class="article-faq" aria-label="Frequently asked questions">
+                    <h2>Frequently asked questions</h2>
+                    <h3>Is Duck.ai private?</h3>
+                    <p>In a specific and meaningful sense, yes. DuckDuckGo removes metadata such as your IP address before calling the model, so requests appear to come from DuckDuckGo rather than from you, and contracts prohibit providers from training on your conversations. What it does not do is keep your text on your device. The prompt is still transmitted to a third-party provider, so Duck.ai delivers anonymity rather than confidentiality.</p>
+                    <h3>Does Duck.ai run AI models locally?</h3>
+                    <p>No. It is a front end to hosted models. Inference runs on providers' servers, including OpenAI, Anthropic, and Mistral through together.ai, with two open models hosted by Tinfoil in a Trusted Execution Environment. Chat history can be kept locally in your browser, but the model never runs on your device, which is why Duck.ai needs a connection for every message.</p>
+                    <h3>What is the difference between anonymity and confidentiality?</h3>
+                    <p>Anonymity means a third party receives your content but cannot tell it came from you. Confidentiality means the third party never receives it. A proxy provides the first; local inference provides the second. When the sensitive part is the content itself, anonymity does not protect it.</p>
+                    <h3>Can On Device AI work with no internet connection?</h3>
+                    <p>Yes, once a model is downloaded. Chat, document questions, transcription, and speech continue in airplane mode or on an isolated network.</p>
+                    <h3>Which is more private, Duck.ai or running a model locally?</h3>
+                    <p>Locally, because the prompt is never transmitted. Duck.ai anonymizes the request and still sends your text to a hosted model. A local model produces no request, so there is no retention window, no contractual exception, and no network requirement. Cloud options in any app, including our own optional providers, are a separate arrangement and are discussed above.</p>
+                    <h3>Does Duck.ai delete my prompt after one hour?</h3>
+                    <p>Not as an absolute guarantee. The one-hour figure describes ordinary prompt caching at OpenAI and Anthropic. DuckDuckGo separately documents that Anthropic chats may be retained where required by law or to combat malicious use, and its Privacy Policy sets the contractual ceiling at "at most within 30 days, with limited exceptions for safety and legal compliance." Zero Data Retention is a contractual default with exceptions, not a technical impossibility.</p>
+                    <h3>Is Duck.ai free, and are there usage limits?</h3>
+                    <p>It is free with a daily usage limit. Subscribers get higher daily and weekly limits, Pro gets twice the limits of Plus, and exact message counts are not published because cost per prompt varies by model. Extra usage cannot be bought separately, and the strongest models require Plus at $9.99 per month or Pro at $19.99 per month. On Device AI has no message quota at all; Pro unlocks features, not turns.</p>
+                    <h3>Can I run the same open models Duck.ai uses, locally?</h3>
+                    <p>gpt-oss-120b is in On Device AI's catalog, along with 70B-class Llama, Qwen, and DeepSeek models and the Gemma family. Duck.ai's Tinfoil option is a real technical protection, but open weights can be run on your own hardware, which removes the proxy, the enclave, the agreement, and the network from the picture entirely.</p>
+                    <h3>When is Duck.ai the better choice?</h3>
+                    <p>When you want frontier-model quality for free with nothing installed, and the content is not confidential. An iPhone-sized model cannot match the largest hosted models on hard reasoning, though a well-specified Mac narrows the gap considerably.</p>
+                    <h3>When does fully local AI matter more?</h3>
+                    <p>When the content is the secret, when an obligation constrains where data may travel, when the work has to continue offline, or when today's guarantee must still hold years from now regardless of any company's future policy or ownership.</p>
+                </section>
+
+                <aside class="article-cta" aria-label="Try it">
+                    <p>On Device AI runs local models on iPhone, iPad, Mac, and Apple Vision Pro. Private by default, no account required.</p>
+                    <p><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download On Device AI</a></p>
+                </aside>
+
+                <div class="article-signpost"><a href="index.html">← Back to News &amp; Blogs</a><a href="only-ai-app-collects-zero-data.html">Our zero-data architecture →</a><a href="../use-cases/private-chatgpt-alternative-iphone-mac.html">Private ChatGPT alternative →</a></div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <ul class="footer-links">
+                <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
+                <li><a href="../pages/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="../docs/">Documentation</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+            <p class="footer-copy">&copy; 2026 OnDevice-AI App.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

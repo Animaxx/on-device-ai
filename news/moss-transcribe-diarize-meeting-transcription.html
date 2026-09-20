@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOSS Transcribe + Diarize: Speaker-Labeled Meeting Transcripts On Device — On Device AI</title>
+    <meta name="description"
+        content="On Device AI adds MOSS Transcribe + Diarize, one local model that returns transcript text and speaker turns in a single pass. Record or import a meeting and get Speaker 1 and Speaker 2 labels offline on iPad and Apple silicon Mac.">
+    <meta name="keywords"
+        content="MOSS Transcribe Diarize, on device meeting transcription, speaker labels transcript, local speech to text mac, offline meeting notes app, core ml transcription model, who said what transcript, private meeting transcript ipad, long audio transcription on device, voice note speaker diarization, import m4a transcribe offline, apple silicon transcription model">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="canonical" href="https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/news.css?v=3">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="On Device AI">
+    <meta property="og:url" content="https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html">
+    <meta property="og:title" content="MOSS Transcribe + Diarize: Speaker-Labeled Meeting Transcripts On Device">
+    <meta property="og:description"
+        content="One local model writes the transcript and separates the speakers in the same pass. Record or import a meeting, keep the audio on your device, and read who said what.">
+    <meta property="og:image" content="https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="1514">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html">
+    <meta name="twitter:title" content="MOSS Transcribe + Diarize: Speaker-Labeled Meeting Transcripts On Device">
+    <meta name="twitter:description"
+        content="A single on-device model returns transcript text with speaker turns. Works for recordings, imported audio, re-transcription, Mac Voice Typing, and Shortcuts.">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ondevice-ai.app/"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://ondevice-ai.app/news/"
+      },{
+        "@type": "ListItem",
+        "position": 3,
+        "name": "MOSS Transcribe + Diarize Meeting Transcription",
+        "item": "https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html"
+      }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "MOSS Transcribe + Diarize: Speaker-Labeled Meeting Transcripts On Device",
+      "description": "On Device AI adds MOSS Transcribe + Diarize, one local model that returns transcript text and speaker turns in a single pass for recordings, imports, re-transcription, Mac Voice Typing, and Shortcuts.",
+      "datePublished": "2026-09-19",
+      "dateModified": "2026-09-19",
+      "inLanguage": "en",
+      "isPartOf": { "@type": "Blog", "name": "On Device AI News & Blogs", "url": "https://ondevice-ai.app/news/" },
+      "about": { "@type": "SoftwareApplication", "name": "On Device AI", "applicationCategory": "Productivity", "operatingSystem": "iOS, iPadOS, macOS, visionOS" },
+      "author": {
+        "@type": "Organization",
+        "name": "On Device AI Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "On Device AI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ondevice-ai.app/images/icon.png"
+        }
+      },
+      "mainEntityOfPage": "https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html",
+      "url": "https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html",
+      "image": "https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp",
+      "articleSection": "Feature Deep-Dive",
+      "keywords": "MOSS Transcribe Diarize, on device meeting transcription, speaker labels transcript, local speech to text mac, offline meeting notes app, core ml transcription model, long audio transcription on device"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is MOSS Transcribe + Diarize in On Device AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOSS Transcribe + Diarize is an on-device transcription model available in On Device AI. It returns transcript text together with timestamped speaker turns from the same model pass, so a meeting transcript can show Speaker 1 and Speaker 2 without running a separate speaker diarization stage. Two variants are offered: a Core ML Int8 build of about 1.2 GB and an MLX Int5 build of about 1 GB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does MOSS transcription run offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After the model is downloaded once, transcription runs locally on the device. Audio and transcript text are not uploaded for processing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can MOSS handle a long meeting recording?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On Device AI processes audio longer than one model inference window as a sequence of bounded passes over the complete timeline, then merges the result into a single transcript aligned to the original recording. Passes run one after another so memory stays bounded, and a failed or cancelled run does not overwrite the transcript you already had."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are speaker labels consistent across a long recording?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Within a single pass, the model's speaker turns are kept as is. When a long recording needs several passes, labels stay scoped to each pass unless full-recording speaker reconciliation runs, because the same label text in two different passes is not proof of the same person. On Device AI records which kind of labeling a transcript contains so later edits and summaries do not overstate it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages and devices does MOSS support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOSS currently covers English and is offered on supported iPad and Apple silicon Mac devices. Each model row in Voice & Speech settings lists its language coverage, download size, estimated memory use, device requirement, and membership requirement before you download it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I use MOSS inside the app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOSS is eligible for Voice Note recordings, imported audio files, re-transcription of saved audio, Voice Typing on macOS, and the Transcribe Audio action in Shortcuts. It is a batch model, so transcription starts after capture finishes and shows no live partial text."
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="alternate" type="application/rss+xml" href="https://ondevice-ai.app/feed.xml">
+</head>
+
+<body class="news-page">
+    <header class="site-header scrolled">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo">
+                <img src="../images/icon.png" alt="On Device AI">
+                <span>On Device AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../docs/">Docs</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle theme">
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                    </button>
+                </li>
+                <li><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="news-main">
+        <article class="container article-main">
+            <header class="article-hero">
+                <span class="news-kicker">Feature deep-dive</span>
+                <h1>MOSS Transcribe + Diarize: one local model that writes the transcript and separates the speakers</h1>
+                <div class="article-meta">
+                    <span>On Device AI Team</span>
+                    <span><time datetime="2026-09-19">September 19, 2026</time></span>
+                </div>
+                <p class="article-dek">Most transcription stacks answer one question: what was said. A meeting needs
+                    the second one too. The new MOSS Transcribe + Diarize model in On Device AI Voice Note returns
+                    both from the same pass, on your own iPad or Mac, with the recording never leaving the device.</p>
+            </header>
+
+            <div class="article-content">
+                <aside class="article-answer" aria-label="Key takeaway">
+                    <p><strong>MOSS Transcribe + Diarize</strong> is an on-device transcription model in
+                        <a href="../docs/voice-notes.html">Voice Note</a> that produces timestamped speaker turns as
+                        part of its own output. When those turns pass validation, On Device AI keeps them and skips a
+                        second diarization stage. It works for recordings, imported audio, re-transcription, macOS
+                        Voice Typing, and the Transcribe Audio shortcut. Two builds are offered: Core ML Int8 at about
+                        1.2 GB and MLX Int5 at about 1 GB, both English, both Pro, both fully local after download.</p>
+                </aside>
+
+                <section>
+                    <h2>Why "who said what" was the hard part</h2>
+                    <p>Speaker labeling has normally been a second job. One model turns audio into words, another
+                        model clusters voices into speakers, and the app aligns the two results afterward. That
+                        works, and On Device AI has shipped
+                        <a href="speaker-diarization-meeting-transcription-on-device-ai.html">speaker diarization</a>
+                        this way for a while. It also means two model downloads, two chances to disagree, and the
+                        familiar failure mode where a three-word interjection lands on the wrong person because the
+                        clustering boundary and the sentence boundary are not in the same place.</p>
+                    <p>For a solo memo, none of that matters. For a client call with four voices, it decides whether
+                        the transcript is useful the next morning.</p>
+                </section>
+
+                <section>
+                    <h2>What changes with MOSS</h2>
+                    <p>MOSS Transcribe + Diarize is a single 0.9B speech model that emits speaker-attributed,
+                        timestamped segments directly. The transcript arrives already divided into turns, so the app
+                        is not reconstructing who spoke from a separate similarity score. When the model's native
+                        segments validate against the audio, On Device AI keeps them and does not run a redundant
+                        diarization pass. If they fail validation, the app discards the invalid attribution and falls
+                        back to the configured diarization path rather than showing labels it cannot stand behind.</p>
+                    <p>In the transcript view this looks ordinary, which is the point: turn on <strong>Speakers</strong>
+                        and each line carries its label, with playback still synced to the audio.</p>
+                </section>
+
+                <figure class="article-figure">
+                    <img src="../images/screenshorts/mac_voice_note_moss_speakers.webp"
+                        alt="On Device AI Voice Note on Mac showing a speaker-labeled transcript and the MOSS Transcribe + Diarize Core ML Int8 model selected for re-transcription"
+                        loading="lazy" width="1600" height="1514">
+                    <figcaption>A 17-minute imported recording, transcribed with MOSS Transcribe + Diarize Core ML
+                        Int8. Speaker turns come from the model itself; Re-Transcript lets you run the same audio
+                        again with a different model or language.</figcaption>
+                </figure>
+
+                <section>
+                    <h2>Long meetings are not truncated to fit the model</h2>
+                    <p>Every speech model has an inference window. The lazy approach is to make that window the
+                        recording limit and stop capture at 30 seconds. On Device AI treats the two as separate
+                        things. Recording keeps going until you stop it, and a completed recording longer than one
+                        window is processed as a sequence of bounded passes that cover the full timeline.</p>
+                    <ul>
+                        <li>Passes run one at a time, so memory use does not grow with the length of the meeting.</li>
+                        <li>Split points prefer quiet moments near the target boundary, with padding so words at the
+                            seam are not lost, and each interval is owned by exactly one pass so nothing is written
+                            into the transcript twice.</li>
+                        <li>Timestamps are converted back to the original recording timeline, and the app does not
+                            invent word-level timings the model never produced.</li>
+                        <li>You get one saved transcript, not a pile of fragments. If a pass cannot complete or you
+                            cancel, the previous transcript and the original audio stay exactly as they were.</li>
+                    </ul>
+                    <p>There is an honest limit worth stating. A speaker label produced in pass three is not
+                        automatically the same person as the identically named label in pass one. On Device AI keeps
+                        those identities scoped to their pass unless full-recording speaker reconciliation runs, and
+                        it records which kind of labeling a transcript holds, so a later summary does not quietly
+                        merge two people into one.</p>
+                </section>
+
+                <section>
+                    <h2>Where you can select it</h2>
+                    <p>MOSS is eligible across the batch transcription workflows, not just new recordings:</p>
+                    <ul>
+                        <li>Voice Note recording on supported devices.</li>
+                        <li>Imported audio files, including a call or meeting recorded by another app.</li>
+                        <li>Re-transcription of audio you already saved, which is the fastest way to upgrade an old
+                            note to speaker-labeled text without recording anything again.</li>
+                        <li><a href="../docs/voice-typing.html">Voice Typing</a> on macOS, where capture runs first
+                            and text is inserted after processing.</li>
+                        <li>The Transcribe Audio action in
+                            <a href="../docs/shortcuts-automation.html">Shortcuts and Siri</a>, which returns one
+                            complete transcript without opening the app.</li>
+                    </ul>
+                    <p>Because MOSS is a batch model, it shows no live partial text while you talk. Transcription
+                        starts when capture ends. For dictation where you want words appearing as you speak, an
+                        Apple Speech or Whisper model is still the better choice, and the app keeps those selections
+                        independent per workflow.</p>
+                </section>
+
+                <section>
+                    <h2>What it asks of your device</h2>
+                    <ul>
+                        <li><strong>MOSS Transcribe + Diarize Core ML Int8</strong> — about 1.2 GB to download,
+                            roughly 1.75 GB of memory while running.</li>
+                        <li><strong>MOSS Transcribe + Diarize MLX Int5</strong> — about 1 GB to download, roughly
+                            1.5 GB of memory while running.</li>
+                        <li>English, with speaker-segment timing rather than word-level timestamps.</li>
+                        <li>Supported iPad and Apple silicon Mac devices, Pro membership, and an explicit model
+                            download before offline use.</li>
+                    </ul>
+                    <p>Every model row in Voice &amp; Speech settings shows this information before you commit to a
+                        download, including language coverage, measured size, estimated memory, device requirement,
+                        and whether speaker labels are included. Selecting a model never silently swaps it for
+                        another one because a recording ran long or memory got tight; if the app cannot continue
+                        safely, it says so and asks you to free memory and retry.</p>
+                </section>
+
+                <section>
+                    <h2>The transcript is the start of the work, not the end</h2>
+                    <p>Once the turns are labeled, the rest of the app can use them. Summarize, bullet points, and
+                        action items pass speaker context into the prompt, so the model reads "Speaker 2 pushed back
+                        on the timeline" instead of "someone pushed back." That difference shows up directly in how
+                        much editing the summary needs.</p>
+                    <p>From there, export the transcript as plain text, SubRip subtitles, or Markdown, or import it
+                        into a <a href="../docs/knowledge-libraries.html">Knowledge Library</a> so the decisions from
+                        that call become searchable project context alongside your documents.</p>
+                </section>
+
+                <figure class="article-figure">
+                    <img src="../images/screenshorts/mac_voice_note_moss_summary.webp"
+                        alt="On Device AI summarizing a Voice Note transcript in AI Chat with a local model on Mac"
+                        loading="lazy" width="1600" height="1514">
+                    <figcaption>Summaries and action items run through a local chat model, so the meeting content
+                        stays on the same machine that recorded it.</figcaption>
+                </figure>
+
+                <section>
+                    <h2>Why this only makes sense locally</h2>
+                    <p>Meetings carry the material people are least willing to paste into a public chatbot: pricing,
+                        hiring, roadmap changes, named clients, patient and case details. Apple's own
+                        <a href="https://developer.apple.com/app-store/app-privacy-details/" rel="noopener noreferrer">App
+                        Privacy guidance</a> treats audio recordings as sensitive data, and most transcription
+                        services resolve that by asking you to upload anyway.</p>
+                    <p>On Device AI takes the other route. The recording, the model, the speaker turns, and the
+                        summary all stay on your hardware, which also means the workflow keeps running on a plane, in
+                        a hospital basement, or on a network you would rather not trust. Cloud providers remain
+                        available elsewhere in the app, off by default, for the moments you actually want them.</p>
+                </section>
+
+                <section class="article-faq" aria-label="Frequently asked questions">
+                    <h2>Frequently asked questions</h2>
+                    <h3>Do I still need the separate speaker diarization model?</h3>
+                    <p>Not for a MOSS transcript whose native speaker turns validate. The separate diarization path
+                        remains as a fallback, and full-recording reconciliation still uses it when a long, multi-pass
+                        transcript needs consistent speaker identities.</p>
+                    <h3>Can I re-transcribe an old Voice Note with MOSS?</h3>
+                    <p>Yes, if the audio was saved. Open the note, choose MOSS under Re-Transcript, and run it. The
+                        existing transcript is replaced only after the new one completes successfully.</p>
+                    <h3>Does a long recording cost more than one transcription?</h3>
+                    <p>No. All internal passes and retries count as a single user transcription for persistence and
+                        usage, and they produce a single Voice Note.</p>
+                    <h3>Can I edit the speaker labels?</h3>
+                    <p>Yes. Labels derived from MOSS output can be renamed or reassigned using the same review flow
+                        as other diarization results, and the edit is saved with the note.</p>
+                    <h3>Which model should I pick for a meeting?</h3>
+                    <p>Start with MOSS Transcribe + Diarize Core ML Int8 on a supported iPad or Apple silicon Mac
+                        when the recording has more than one voice. For single-speaker dictation or a language MOSS
+                        does not cover, a Whisper or Apple Speech option is a better fit.</p>
+                </section>
+
+                <div class="article-signpost">
+                    <a href="index.html">← Back to News &amp; Blogs</a>
+                    <a href="../docs/voice-notes.html">Voice Notes guide →</a>
+                    <a href="../use-cases/offline-ai-meeting-transcription-speaker-diarization.html">Offline meeting transcription →</a>
+                    <a href="https://apps.apple.com/app/id6497060890" rel="noopener noreferrer">Download On Device AI →</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <ul class="footer-links">
+                <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
+                <li><a href="../pages/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="../docs/">Documentation</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+            <p class="footer-copy">&copy; 2026 OnDevice-AI App.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
