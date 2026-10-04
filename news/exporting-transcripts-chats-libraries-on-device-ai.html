@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What You Can Take With You: Exporting Transcripts, Chats and Libraries | On Device AI</title>
+    <meta name="description"
+        content="How to get your transcripts, recordings, chats, and Knowledge Libraries out of On Device AI, in which formats, and what doesn't export yet.">
+    <meta name="keywords"
+        content="export transcript Markdown, export voice memo transcript SRT, export AI chat Markdown, backup private AI app, on device AI export, local AI data portability, Knowledge Pack kllib, move notes to Obsidian, iPhone app backup local data, offline notes app export">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="canonical" href="https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/news.css?v=3">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="On Device AI">
+    <meta property="og:url" content="https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html">
+    <meta property="og:title" content="What You Can Take With You: Exporting Transcripts, Chats and Libraries">
+    <meta property="og:description"
+        content="Everything in On Device AI lives on your device, so export has to happen there too. Here's what you can take out today, in which formats, and what we haven't built yet.">
+    <meta property="og:image" content="https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="1514">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html">
+    <meta name="twitter:title" content="What You Can Take With You: Exporting Transcripts, Chats and Libraries">
+    <meta name="twitter:description"
+        content="Transcripts as TXT, Markdown, or SRT. Original audio. Chats as Markdown. Libraries as Knowledge Packs. Plus the gaps, stated plainly.">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "What You Can Take With You: Exporting Transcripts, Chats and Libraries",
+      "description": "A complete inventory of what can be exported from On Device AI today: Voice Note transcripts as TXT, Markdown, or SRT, original recordings, AI Chat conversations as Markdown, and Knowledge Libraries as Knowledge Packs. It also covers device backups, imports, and what does not export yet.",
+      "datePublished": "2026-10-01",
+      "dateModified": "2026-10-01",
+      "inLanguage": "en",
+      "keywords": ["export", "data portability", "Markdown", "SRT", "transcripts", "Knowledge Pack", "backup", "Obsidian", "on-device AI", "Apple"],
+      "author": { "@type": "Organization", "name": "On Device AI Team" },
+      "publisher": { "@type": "Organization", "name": "On Device AI", "logo": { "@type": "ImageObject", "url": "https://ondevice-ai.app/images/icon.png" } },
+      "mainEntityOfPage": "https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html",
+      "url": "https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html",
+      "image": "https://ondevice-ai.app/images/screenshorts/mac_voice_note_moss_speakers.webp",
+      "articleSection": "Guide",
+      "isPartOf": { "@type": "Blog", "name": "On Device AI News & Blogs", "url": "https://ondevice-ai.app/news/" },
+      "about": { "@type": "SoftwareApplication", "name": "On Device AI", "applicationCategory": "Productivity", "operatingSystem": "iOS, iPadOS, macOS, visionOS" },
+      "citation": [
+        "https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ondevice-ai.app/" },
+        { "@type": "ListItem", "position": 2, "name": "News & Blogs", "item": "https://ondevice-ai.app/news/" },
+        { "@type": "ListItem", "position": 3, "name": "Exporting Transcripts, Chats and Libraries", "item": "https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Can I export Voice Note transcripts from On Device AI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Export menu for a Voice Note transcript saves it as plain text (.txt), Markdown (.md) with timestamped segments when the model provides timings, or SubRip subtitles (.srt). On Mac a save panel opens; on iPhone and iPad the file goes to the share sheet, so you can save it to Files or send it to another app." } },
+        { "@type": "Question", "name": "Can I get the original audio recording out?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The Voice Playback card for each recording has Share and Download actions that hand over the audio file itself." } },
+        { "@type": "Question", "name": "Can I export AI Chat conversations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, one conversation at a time. In the conversation list, choose Export as Markdown to save the conversation as a .md file, or Export as Markdown (with Reasoning) to include the model's reasoning. Individual replies can be shared from their message menu." } },
+        { "@type": "Question", "name": "Can I export Text Notes or Knowledge Library documents as files?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Text Notes and Knowledge Library documents can be copied between libraries, moved to Listen, or exported together as a Knowledge Pack, but there is no action that saves an individual note as a Markdown file. For now, open the note in the editor and copy its text." } },
+        { "@type": "Question", "name": "Can other apps open a Knowledge Pack?", "acceptedAnswer": { "@type": "Answer", "text": "No. A Knowledge Pack (.kllib) is a protected file that only On Device AI can open. It is designed for moving a library, with its search index, between your devices or to another On Device AI user, and for keeping a restorable copy. It is not a way to take content into a different app." } },
+        { "@type": "Question", "name": "Is my On Device AI data included in iPhone backups?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, by default. On Device AI keeps its database and recordings in app folders that iCloud Backup and computer backups include, and the app does not exclude them. On Mac, Time Machine covers the app's data folder as part of your user Library. On Device AI does not yet have its own one-tap backup and restore." } },
+        { "@type": "Question", "name": "Do exports require Pro?", "acceptedAnswer": { "@type": "Answer", "text": "No. Exporting transcripts, recordings, chats, and Knowledge Packs is available on the free version. Some imports have Pro limits, such as importing audio recordings or larger Knowledge Packs." } }
+      ]
+    }
+    </script>
+    <link rel="alternate" type="application/rss+xml" href="https://ondevice-ai.app/feed.xml">
+</head>
+
+<body class="news-page">
+    <header class="site-header scrolled">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo"><img src="../images/icon.png" alt="On Device AI"><span>On Device AI</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../docs/">Docs</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg></button></li>
+                <li><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="news-main">
+        <article class="container article-main">
+            <header class="article-hero">
+                <span class="news-kicker">Guide</span>
+                <h1>What you can take with you: exporting transcripts, chats and libraries</h1>
+                <div class="article-meta"><span>On Device AI Team</span><span><time datetime="2026-10-01">October 1, 2026</time></span></div>
+                <p class="article-dek">If your notes never leave your device, how do you get them out when you want
+                    to? Private software has to answer that question on the device, because there's no server holding
+                    a copy. Here is the full inventory, including the parts we haven't built yet.</p>
+            </header>
+
+            <div class="article-content">
+                <aside class="article-answer" aria-label="Key takeaway">
+                    <p>In On Device AI today, you can export <strong>Voice Note transcripts</strong> as TXT, Markdown,
+                        or SRT, save the <strong>original audio</strong> of any recording, export <strong>AI Chat
+                        conversations</strong> as Markdown, and pack a whole <strong>Knowledge Library</strong> into a
+                        Knowledge Pack for another device. None of that requires Pro. iPhone, iPad, and Mac backups
+                        include the app's data by default. What you <em>can't</em> do yet is save Text Notes or library
+                        documents as individual files, or back up the whole app in one step.</p>
+                </aside>
+
+                <section>
+                    <h2>Why we're writing this down</h2>
+                    <p>On Device AI is built by a small team. A reasonable person looking at a small app with a few
+                        hundred ratings will ask what happens to their recordings and notes if the app stops being
+                        updated. We'd ask the same thing.</p>
+                    <p>The usual answer from cloud tools is an account export: log in, request an archive, wait for an
+                        email. We can't offer that, because there's no account and no server with your data on it.
+                        Every export has to start on the device where the data lives. That's a good property for
+                        privacy, and it puts the burden on us to make those exports obvious and complete. They're
+                        obvious in some places and not complete everywhere, so here's the honest list.</p>
+                </section>
+
+                <section>
+                    <h2>Voice Notes: the transcript and the original recording</h2>
+                    <p>This is the most complete part of the story, which makes sense, because recordings are usually
+                        the hardest material to replace.</p>
+                    <p>Under any transcript in <a href="../docs/voice-notes.html">Voice Note</a>, the
+                        <strong>Export</strong> menu offers three formats:</p>
+                    <ul>
+                        <li>Plain text (.txt), for pasting anywhere.</li>
+                        <li>Markdown (.md), split into timestamped segments when the speech model provides timings. It
+                            drops straight into an Obsidian vault or any Markdown editor.</li>
+                        <li>SubRip (.srt), for subtitles in a video editor or player.</li>
+                    </ul>
+                    <p>On Mac, a save panel lets you pick the folder. On iPhone and iPad, the file goes to the share
+                        sheet, so you can save it to Files, AirDrop it, or send it to another app.</p>
+                    <p>The audio itself is yours too. The Voice Playback card on each recording has
+                        <strong>Share</strong> and <strong>Download</strong> buttons that hand over the actual audio
+                        file, not a re-encoded copy. If you ever want to transcribe the same meeting in a different
+                        tool, you can.</p>
+                </section>
+
+                <figure class="article-figure">
+                    <img src="../images/screenshorts/mac_voice_note_moss_speakers.webp"
+                        alt="On Device AI Voice Note on Mac with the Voice Playback card showing audio Share and Download buttons and an Export menu below the transcript"
+                        loading="lazy" width="1600" height="1514">
+                    <figcaption>Voice Note on Mac. The audio file's Share and Download buttons sit on the playback card,
+                        and Export at the bottom saves the transcript as TXT, Markdown, or SRT.</figcaption>
+                </figure>
+
+                <section>
+                    <h2>AI Chat: one Markdown file per conversation</h2>
+                    <p>In the conversation list, open a conversation's menu and choose <strong>Export as
+                        Markdown</strong>. You get a .md file with each turn under its own heading. <strong>Export as
+                        Markdown (with Reasoning)</strong> keeps the model's reasoning too, which is useful when you
+                        want to keep how an answer was reached and not just the answer.</p>
+                    <p>You can also share a single reply from its message menu, which is quicker when you only need
+                        one good answer in an email.</p>
+                    <p>Export works one conversation at a time. The batch selection in the conversation list saves
+                        several chats into a Knowledge Library at once, but it doesn't write them out as files.</p>
+                </section>
+
+                <section>
+                    <h2>Knowledge Libraries: a Knowledge Pack, for moving or keeping</h2>
+                    <p>A whole library exports as a single <a href="encrypted-knowledge-pack-private-sharing.html">Knowledge
+                        Pack</a> (.kllib). The pack carries the documents together with their finished search index, so
+                        the library works immediately when it's imported on another iPhone, iPad, or Mac, with no
+                        re-indexing and no network. You can add a password when the contents are sensitive.</p>
+                    <p>We want to be precise about what this is. A Knowledge Pack is a protected file that only On
+                        Device AI can open. It's the right tool for moving a library to a new device, handing it to a
+                        colleague who also uses the app, or keeping a restorable copy in your archive. It is not a way
+                        to take your library's content into a different app.</p>
+                    <p>Exporting a pack is free. Importing has limits on the free version: one pack of up to five
+                        documents when no library exists yet. Larger packs and more libraries need Pro.</p>
+                </section>
+
+                <section>
+                    <h2>What doesn't export yet</h2>
+                    <p>This is the section we'd rather not have to write.</p>
+                    <ul>
+                        <li>Text Notes and Knowledge Library documents can't be saved as individual files. You can copy
+                            them to another library, move them to Listen, or include them in a Knowledge Pack. To get
+                            one into another app today, open it in the editor and copy the text.</li>
+                        <li>There's no one-step backup of the whole app. Recordings, chats, and libraries each export
+                            from their own screens.</li>
+                        <li>There's no sync between your devices. A Knowledge Pack is the way to move a library from
+                            your Mac to your iPad.</li>
+                        <li>Chat export works one conversation at a time.</li>
+                    </ul>
+                    <p>Plain-file export for notes and library documents is the most obvious gap on this list. We
+                        know it.</p>
+                </section>
+
+                <section>
+                    <h2>The full inventory</h2>
+                    <table>
+                        <thead>
+                            <tr><th>What</th><th>How to get it out</th><th>Format</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Voice Note transcript</td><td>Export menu under the transcript</td><td>TXT, Markdown, SRT</td></tr>
+                            <tr><td>Voice Note audio</td><td>Share or Download on the playback card</td><td>The original audio file</td></tr>
+                            <tr><td>AI Chat conversation</td><td>Export as Markdown in the conversation list</td><td>Markdown, with or without reasoning</td></tr>
+                            <tr><td>Single chat reply</td><td>Share in the message menu</td><td>Text</td></tr>
+                            <tr><td>Text to Speech audio</td><td>Share or Download on the playback screen</td><td>Audio file</td></tr>
+                            <tr><td>Knowledge Library</td><td>Export in Knowledge</td><td>Knowledge Pack (.kllib), opens in On Device AI only</td></tr>
+                            <tr><td>Text Note or library document</td><td>Copy text from the editor</td><td>No file export yet</td></tr>
+                            <tr><td>Everything at once</td><td>Your device backup</td><td>iCloud Backup, computer backup, or Time Machine</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h2>Device backups cover the rest</h2>
+                    <p>Until we ship our own backup, the operating system does that job, and it does it reasonably
+                        well. On iPhone and iPad, Apple's
+                        <a href="https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html" rel="noopener noreferrer">file
+                        system guide</a> says the app's Documents and Library folders are included in iCloud and
+                        computer backups, with the exception of caches. On Device AI keeps its database and your
+                        recordings in those folders and doesn't opt them out. Restore a backup to a new iPhone and the
+                        app's data comes back with it. On Mac, Time Machine backs up the app's data folder as part of
+                        your user Library.</p>
+                    <p>Two caveats. Cloud provider API keys are stored in the Keychain, so you may need to enter them
+                        again after moving to a new device. And a device backup restores everything or nothing, which
+                        is why the per-item exports above still matter.</p>
+                </section>
+
+                <section>
+                    <h2>Getting things in is just as open</h2>
+                    <p>Portability runs both ways. If you're coming from another tool, a
+                        <a href="../docs/knowledge-libraries.html">Knowledge Library</a> can import individual Markdown
+                        and text files, a whole folder such as an Obsidian vault, or a Notion export ZIP. Each note
+                        becomes an editable document that records where it came from. Voice Note can import audio
+                        recorded elsewhere (Pro), and transcripts from other apps come in as ordinary text or Markdown
+                        files.</p>
+                    <p>We think that matters as much as export. An app that only accepts data in its own format, or
+                        only lets it out in its own format, is asking for trust it hasn't earned.</p>
+                </section>
+
+                <section>
+                    <h2>A simple routine if you depend on the app</h2>
+                    <ol>
+                        <li>Keep iCloud Backup or Time Machine on. It's the only thing that captures everything at
+                            once.</li>
+                        <li>After an important meeting, export the transcript as Markdown into the folder where you
+                            keep long-term notes.</li>
+                        <li>Export chats you'll want to cite later as Markdown, while they're fresh.</li>
+                        <li>Once a month, export a Knowledge Pack of the libraries you'd hate to rebuild, and store the
+                            files wherever you keep archives.</li>
+                    </ol>
+                    <p>It takes a few minutes, and none of it goes through a server.</p>
+                </section>
+
+                <section class="article-faq" aria-label="Frequently asked questions">
+                    <h2>Frequently asked questions</h2>
+                    <h3>Can I export Voice Note transcripts?</h3>
+                    <p>Yes, as plain text, Markdown (timestamped when the model provides timings), or SRT subtitles.
+                        Mac opens a save panel; iPhone and iPad use the share sheet.</p>
+                    <h3>Can I get the original audio recording out?</h3>
+                    <p>Yes. Use Share or Download on the Voice Playback card for that recording.</p>
+                    <h3>Can I export AI Chat conversations?</h3>
+                    <p>Yes, one at a time, as Markdown with or without the model's reasoning. Single replies can be
+                        shared from their message menu.</p>
+                    <h3>Can I export Text Notes or Knowledge Library documents as files?</h3>
+                    <p>Not yet. You can copy their text from the editor, or export the whole library as a Knowledge
+                        Pack for use in On Device AI.</p>
+                    <h3>Can other apps open a Knowledge Pack?</h3>
+                    <p>No. It's a protected file for On Device AI, meant for moving a library between devices or people
+                        and for keeping a restorable copy.</p>
+                    <h3>Is my data included in iPhone backups?</h3>
+                    <p>Yes, by default. The database and recordings live in folders that iCloud and computer backups
+                        include, and the app doesn't exclude them. There's no in-app one-tap backup yet.</p>
+                    <h3>Do exports require Pro?</h3>
+                    <p>No. Exporting transcripts, recordings, chats, and Knowledge Packs is free. Some imports have Pro
+                        limits.</p>
+                </section>
+
+                <aside class="article-cta" aria-label="Try it">
+                    <p>On Device AI keeps your recordings, chats, and notes on iPhone, iPad, and Mac, with no account
+                        and no server holding a copy.</p>
+                    <p><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download On Device AI</a></p>
+                </aside>
+
+                <div class="article-signpost">
+                    <a href="index.html">← Back to News &amp; Blogs</a>
+                    <a href="encrypted-knowledge-pack-private-sharing.html">Knowledge Packs in depth →</a>
+                    <a href="on-device-ai-vs-macwhisper-superwhisper.html">On Device AI vs MacWhisper and Superwhisper →</a>
+                    <a href="../docs/voice-notes.html">Voice Notes guide →</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <ul class="footer-links">
+                <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
+                <li><a href="../pages/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="../docs/">Documentation</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+            <p class="footer-copy">&copy; 2026 OnDevice-AI App.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

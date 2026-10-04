@@ -243,6 +243,17 @@
     border-bottom: none;
 }
 
+.article-table-scroll {
+    margin: 28px 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.article-table-scroll table {
+    min-width: 760px;
+    margin: 0;
+}
+
 .article-figure {
     margin: 32px 0;
 }

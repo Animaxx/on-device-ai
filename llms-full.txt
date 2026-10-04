@@ -297,6 +297,8 @@ Answer: Yes. On Device AI supports Apple Shortcuts-oriented workflows for notes,
 - Apple Vision Pro local AI: https://ondevice-ai.app/use-cases/apple-vision-pro-local-ai.html
 - News archive: https://ondevice-ai.app/news/
 - News feed: https://ondevice-ai.app/feed.xml
+- Exporting transcripts, recordings, chats, and Knowledge Libraries from On Device AI, with device backups and current export gaps: https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html
+- On Device AI compared with MacWhisper, Superwhisper, and Otter.ai, local transcription versus dictation versus cloud meeting notes versus on-device searchable notes: https://ondevice-ai.app/news/on-device-ai-vs-macwhisper-superwhisper.html
 - Duck.ai compared with fully local AI, anonymity versus confidentiality: https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html
 - MCP servers and installable non-executable AI skills with user-authoritative approval: https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html
 - MOSS Transcribe + Diarize speaker-labeled meeting transcripts on device: https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html
