@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What a 3B AI Model Can Do on an iPhone Offline (2026) | On Device AI</title>
+    <meta name="description"
+        content="What a 1.2B to 4B local LLM can and can't handle on an iPhone in Airplane Mode: 9 models in On Device AI, honest weak spots, local fixes, and 7 test prompts.">
+    <meta name="keywords"
+        content="small LLM iPhone, best local LLM iPhone 2026, what can a 3B model do, Qwen3 4B iPhone, Gemma 4 E2B iPhone, Llama 3.2 3B offline, Phi-4 Mini GGUF, SmolLM3 MLX, offline AI iPhone">
+    <meta name="author" content="On Device AI Team">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <link rel="canonical" href="https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/news.css?v=4">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="On Device AI">
+    <meta property="og:url" content="https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html">
+    <meta property="og:title" content="Small Models, Big Jobs: What a 3B Model on an iPhone Can Do in 2026">
+    <meta property="og:description"
+        content="What 1.2B to 4B models like Qwen3, Gemma 4 E2B, Llama 3.2, Phi-4 Mini, SmolLM3, LFM2.5, and Granite 4.2 handle offline on an iPhone, where they trip up, and 7 prompts to test them yourself.">
+    <meta property="og:image" content="https://ondevice-ai.app/images/phone_screen.webp">
+    <meta property="og:image:width" content="1023">
+    <meta property="og:image:height" content="2224">
+    <meta property="article:published_time" content="2026-11-06">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html">
+    <meta name="twitter:title" content="Small Models, Big Jobs: What a 3B Model on an iPhone Can Do in 2026">
+    <meta name="twitter:description"
+        content="Flip on Airplane Mode and test a 1.2B to 4B model on your iPhone. Nine models in On Device AI, where compact weights hold up or break, local tool fixes, and 7 copy-paste prompts.">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/phone_screen.webp">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Small Models, Big Jobs: What a 3B Model on an iPhone Can Do in 2026",
+  "description": "A practical 2026 guide to running 1.2B to 4B local language models offline on an iPhone in On Device AI. Covers 9 MLX and GGUF models from the catalog, which daily tasks hold up when the facts are in your prompt, how Knowledge Libraries, thinking mode, and the local Calculator tool cover common weak spots, and 7 Airplane Mode prompts to test on your own phone.",
+  "datePublished": "2026-11-06",
+  "dateModified": "2026-11-06",
+  "inLanguage": "en",
+  "keywords": [
+    "small LLM iPhone",
+    "best local LLM iPhone 2026",
+    "what can a 3B model do",
+    "Qwen3 4B iPhone",
+    "Gemma 4 E2B iPhone",
+    "Llama 3.2 3B offline",
+    "Phi-4 Mini GGUF",
+    "SmolLM3 MLX",
+    "offline AI iPhone"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "On Device AI Team"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "On Device AI",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ondevice-ai.app/images/icon.png"
+    }
+  },
+  "mainEntityOfPage": "https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html",
+  "url": "https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html",
+  "image": "https://ondevice-ai.app/images/phone_screen.webp",
+  "articleSection": "Guide",
+  "isPartOf": {
+    "@type": "Blog",
+    "name": "On Device AI News & Blogs",
+    "url": "https://ondevice-ai.app/news/"
+  },
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".article-dek",
+      ".article-answer"
+    ]
+  },
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "On Device AI",
+    "applicationCategory": "Productivity",
+    "operatingSystem": "iOS 18+, iPadOS 18+, macOS 15+, visionOS 2+",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  },
+  "citation": [
+    "https://arxiv.org/abs/2505.09388",
+    "https://arxiv.org/abs/2503.01743",
+    "https://arxiv.org/abs/2407.21783",
+    "https://ai.google.dev/gemma/docs/core/model_card_4"
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ondevice-ai.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "News & Blogs",
+      "item": "https://ondevice-ai.app/news/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What a 3B Model Can Do on iPhone",
+      "item": "https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to test any small local model on an iPhone in Airplane Mode",
+  "description": "Compare small local models in On Device AI with seven copy-paste prompts in Airplane Mode, starting a fresh chat for each prompt.",
+  "totalTime": "PT10M",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "On Device AI on iPhone"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Email rewrite",
+      "text": "Ask the model to calm down a blunt work email without changing the deadline: \"Rewrite this email so it sounds polite and constructive without adding any new promises or changing the Friday 2 PM deadline: 'You sent the wrong spreadsheet again and half the Q3 numbers are missing. Fix the columns and send the right file by Friday at 2 PM or we are dropping your section from the deck.'\""
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Article summary",
+      "text": "Paste a 1,200- to 1,500-word article you already know well, then add: \"Summarize the article above in exactly 5 bullet points, under 20 words per bullet, using only facts stated in the text.\""
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Plain-English explanation",
+      "text": "Try a short concept explanation aimed at a kid: \"Explain how a vaccine teaches your immune system to fight a virus, written for a curious 10-year-old in one short paragraph (under 110 words).\""
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Attached PDF Q&A",
+      "text": "Attach a 3- to 10-page PDF (or load it into a Knowledge Library) and ask 3 factual questions answered in the file, plus 1 detail that isn't in the file to see whether the model admits it isn't mentioned."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Closed-book trivia check",
+      "text": "Test closed-book recall on a tricky trivia question: \"Four chemical elements are named after the Swedish village of Ytterby. Name all four elements, and state the atomic number of terbium.\" (Answer: yttrium, terbium, erbium, and ytterbium; terbium is 65.)"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Logic puzzle",
+      "text": "Run this arrival-time puzzle once with No Think on, and again with No Think off: \"Maya, Noah, and Priya each brought a different snack (apples, pretzels, or grapes) and arrived at 8:50, 9:00, or 9:10. Maya arrived 20 minutes before the person who brought pretzels. Noah brought grapes and did not arrive at 8:50. Who brought apples, and what time did Noah arrive?\" (Answer: Maya brought apples, and Noah arrived at 9:00.)"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Arithmetic check",
+      "text": "Try multi-step math once in plain chat, then again with the local Calculator tool enabled: \"What is 17% of 2,340, plus 125? Show only the final number.\" (Answer: 522.8.)"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can an iPhone run a local AI model completely offline in Airplane Mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. On Device AI runs language and vision models locally on iPhone (iOS 18+), iPad, Mac, and Apple Vision Pro. A 1.7B model is built into the app, and any model you've already downloaded keeps working in Airplane Mode with no account and zero data collection. Your iPhone determines which of the 200+ catalog models are available to download."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does \"3B model\" mean in local AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\"3B\" means roughly 3 billion parameters, the numerical weights a language model learned during training. Once quantized to 4-bit, 6-bit, or 8-bit precision in MLX or GGUF format, a 1.2B to 4B model is small enough to store and run right on an iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a 3B or 4B local model on an iPhone as good as ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for obscure trivia, multi-file code refactors, or live web research. Where it holds its own is everyday work where your text is already in the prompt, like email rewrites, article summaries, plain-English explanations, and PDF Q&A, with the bonus that nothing leaves your phone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do small models get math wrong, and how do I fix it offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Language models predict text tokens one piece at a time instead of carrying digits, so something like 17% of 2,340 + 125 (522.8) often drifts in raw chat. Leaving the free local Calculator tool on in On Device AI sends the math expression to device code and returns the exact number offline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between GGUF and MLX models on iPhone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both formats run locally in On Device AI. MLX is Apple's machine-learning framework built specifically for Apple silicon, while GGUF runs through llama.cpp with a wide choice of 4-bit, 6-bit, and 8-bit quantizations (such as Q4_K_L, Q6_K_L, and Q8_0) plus broad vision-model support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I compare 2 or 3 local models on the same prompt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the model picker in AI Chat, tap the Chat Flow tab, add 2 to 4 models as participants, and set each participant's Context Base to Use Latest User Message. You get 1 fan-out flow with up to 4 models on the free tier, and each model answers your prompt independently."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which iPhone do I need to run 1.2B to 4B models?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any iPhone running iOS 18 or later can run On Device AI. Your device determines which models are available and practical to run, so start with the bundled 1.7B model and step up one size at a time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which small model should I download first in On Device AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Try Built In - Default Model (Qwen3 1.7B) first since it doesn't require a download. After that, grab Qwen3 4B in Model Library for everyday chat and PDF questions, or Google Gemma 4 E2B IT QAT if you want offline photo and receipt reading too."
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="alternate" type="application/rss+xml" href="https://ondevice-ai.app/feed.xml">
+</head>
+
+<body class="news-page">
+    <header class="site-header scrolled">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo"><img src="../images/icon.png" alt="On Device AI"><span>On Device AI</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../docs/">Docs</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><button class="theme-toggle" aria-label="Toggle theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg></button></li>
+                <li><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main class="news-main">
+        <article class="container article-main">
+            <header class="article-hero">
+                <span class="news-kicker">Guide</span>
+                <h1>Small models, big jobs: what a 3B model on an iPhone can do in 2026</h1>
+                <div class="article-meta"><span>On Device AI Team</span><span><time datetime="2026-11-06">November 6, 2026</time></span></div>
+                <p class="article-dek">Public AI leaderboards rank giant models running in data centers. On an iPhone in Airplane Mode, the useful question is much smaller: which everyday jobs hold up on a 1.2B to 4B model, and where does it fall apart?</p>
+            </header>
+
+            <div class="article-content">
+                <aside class="article-answer" aria-label="Short answer">
+                    <p>On Device AI runs 1.2B to 4B language and vision models locally on iPhone (iOS 18+), iPad, Mac, and Apple Vision Pro with no account and zero telemetry. Compact phone models do well on 5 daily jobs where your material is already in the prompt: email rewrites, article summaries, plain-English explanations, short replies, and Q&amp;A over attached PDFs. Left on their own, they struggle with 4 jobs: obscure trivia, one-pass logic puzzles, multi-digit math, and multi-file code. A bundled 1.7B model, 200+ GGUF and MLX models in the catalog, a free 5-document Knowledge Library, optional thinking mode, and a local <strong>Calculator</strong> tool cover most of those gaps offline.</p>
+                </aside>
+
+                <section>
+                    <h2>Why 1.2B to 4B models on iPhone work better in 2026</h2>
+                    <p>In 2026, a 1.2B to 4B local model handles everyday writing, summaries, and document Q&amp;A on an iPhone for two reasons: reasoning distillation and gentler weight compression. Two years ago, a 3B model on a phone could write one polite paragraph and then lost the thread.</p>
+                    <p>Start with how these models are trained. In the <a href="https://arxiv.org/abs/2505.09388" rel="noopener noreferrer">Qwen3 Technical Report (arXiv:2505.09388)</a>, Alibaba Cloud's 2025 release spans 0.6B to 235B parameters across 119 languages, distilling smaller models from frontier teachers and folding two modes into a single checkpoint:</p>
+                    <blockquote><p>"A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-driven responses) into a unified framework." – Qwen Team, <em>Qwen3 Technical Report</em> (arXiv:2505.09388, 2025)</p></blockquote>
+                    <p>Microsoft Research took a similar route in its <a href="https://arxiv.org/abs/2503.01743" rel="noopener noreferrer">Phi-4-Mini Technical Report (arXiv:2503.01743)</a>. Its 3.8B dense Transformer uses a 200K vocabulary, and the authors report its experimental reasoning build on par with 7B and 8B open models on math and logic tasks.</p>
+                    <p>Small parameter counts also leave room for cleaner quantization on a phone. Squeezing a 70B model onto a workstation usually forces 4-bit weights or lower. Because 1.2B to 4B models start small, we ship many GGUF builds (via llama.cpp) at 6-bit (Q6_K, Q6_K_L) or 8-bit (Q8_0). Our Apple MLX builds pair 4-bit and 6-bit weights with quantization-aware training (QAT) or dynamic weight quantization (DWQ). Those extra bits matter far more at 3B than they do at 70B.</p>
+                </section>
+
+                <section>
+                    <h2>Which 1.2B to 4B models are in the On Device AI catalog?</h2>
+                    <p>Out of the 200+ models in the On Device AI catalog, nine cover the 1.2B to 4B iPhone range across Apple MLX and llama.cpp GGUF formats. We bundle Qwen3 1.7B inside the app so you can try local chat right after install, before downloading a gigabyte of weights.</p>
+                    <div class="article-table-scroll">
+                    <table>
+                        <thead>
+                            <tr><th>Catalog model name</th><th>Family &amp; parameters</th><th>Catalog format &amp; quantization</th><th>Best fit on an iPhone</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Built In - Default Model</td><td>Qwen3 1.7B</td><td>MLX 4-bit DWQ (bundled inside the app on iPhone, iPad, and Mac)</td><td>Zero-download starting point for quick rewrites and summaries</td></tr>
+                            <tr><td>LFM2.5 1.2B Thinking / LFM2.5 2.6B</td><td>Liquid AI 1.2B / 2.6B</td><td>GGUF Q8_0 (1.2B) / GGUF Q4_K_M or MLX MXFP4 (2.6B)</td><td>Light downloads, including a dedicated step-by-step reasoning build</td></tr>
+                            <tr><td>Qwen3 VL 2B (GGUF)</td><td>Qwen3 VL 2B</td><td>GGUF Q8_0 + F16 vision projector (also MLX 6-bit)</td><td>Compact offline camera, screenshot, and receipt reading</td></tr>
+                            <tr><td>Meta Llama 3.2 3b</td><td><a href="https://arxiv.org/abs/2407.21783" rel="noopener noreferrer">Llama 3</a> 3.2B</td><td>GGUF Q4_K_L</td><td>Familiar 128K-context 3B baseline for everyday chat and drafting</td></tr>
+                            <tr><td>HuggingFace SmolLM3</td><td>SmolLM3 3B</td><td>MLX 4-bit DWQ or GGUF Q6_K_L</td><td>Open 3B generalist with an optional thinking scratchpad</td></tr>
+                            <tr><td>Granite 4.2 3B</td><td>IBM Granite 3B</td><td>MLX 6-bit or GGUF Q6_K</td><td>Grounded summarization, document Q&amp;A, and local tool calls</td></tr>
+                            <tr><td>Microsoft Phi-4 Mini</td><td>Phi-4 Mini 3.8B</td><td>GGUF Q4_K_L (plus Phi-4 mini reasoning at Q6_K_L)</td><td>Tight instruction following and multi-step logic</td></tr>
+                            <tr><td>Qwen3 4B</td><td>Qwen3 4B</td><td>MLX 6-bit or GGUF Q6_K_L</td><td>Strong all-round text model for daily chat and PDFs</td></tr>
+                            <tr><td>Google Gemma 4 E2B IT QAT</td><td>Gemma 4 E2B (2.3B effective, 5.1B with embeddings)</td><td>GGUF Q4_0 QAT + vision projector (or MLX 4-bit OptiQ)</td><td>Compact multimodal model for text and photos</td></tr>
+                        </tbody>
+                    </table>
+                    </div>
+                    <p>Google's Gemma 4 naming trips people up at first. The "E" in E2B and E4B stands for effective parameters: the <a href="https://ai.google.dev/gemma/docs/core/model_card_4" rel="noopener noreferrer">Gemma 4 model card</a> puts E2B at 2.3B effective parameters (5.1B counting embeddings) and E4B at 4.5B effective (8B with embeddings). That's why E2B sits in this table and E4B doesn't.</p>
+                    <figure class="article-figure article-figure-mobile">
+                        <img src="../images/phone_screen.webp"
+                            alt="On Device AI on iPhone showing the AI Chat sidebar, local conversation list, and a 5,376-token active context window counter"
+                            loading="lazy" width="1023" height="2224">
+                        <figcaption>AI Chat on iPhone. Conversations and history stay on the phone, with no account to set up.</figcaption>
+                    </figure>
+                </section>
+
+                <section>
+                    <h2>1.2B to 4B local models vs cloud AI: job-by-job guide</h2>
+                    <p>Across 9 common phone tasks, 1.2B to 4B local models do well whenever your text or photo is already in the prompt. They fall behind cloud models on open-ended recall or heavy compute unless local tools step in. How a given prompt lands still depends on your iPhone, quantization, and wording, so treat this table as a practical map of where to start.</p>
+                    <div class="article-table-scroll">
+                    <table>
+                        <thead>
+                            <tr><th>Everyday job</th><th>1.2B to 4B offline</th><th>Cloud frontier model</th><th>Why the gap opens or closes</th><th>Local fix in On Device AI</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Rewriting emails, notes, and tone</td><td>Good fit</td><td>Good fit</td><td>Every fact is already in your draft</td><td>Built In - Default Model (1.7B) handles this out of the box</td></tr>
+                            <tr><td>Summarizing pasted articles (1,500 words)</td><td>Good fit</td><td>Good fit</td><td>Reading comprehension beats memorization</td><td>Ask for an exact count (5 bullets, under 20 words each)</td></tr>
+                            <tr><td>Answering from a PDF or notes</td><td>Good fit with retrieval</td><td>Good fit</td><td>Indexed passages keep replies grounded</td><td>Attach the PDF or index up to 5 files in a free <a href="../docs/knowledge-libraries.html">Knowledge Library</a></td></tr>
+                            <tr><td>Explaining concepts in plain English</td><td>Good fit on 3B to 4B</td><td>Good fit</td><td>Core textbook ideas sit comfortably in compact weights</td><td>Name the reader's age and a paragraph cap in the prompt</td></tr>
+                            <tr><td>Reading receipts, labels, and diagrams</td><td>Workable on 2B to 4B VLMs</td><td>Better on tiny handwriting</td><td>Local vision projectors parse layout and printed text</td><td>Use Qwen3 VL 2B (GGUF) or Google Gemma 4 E2B IT QAT</td></tr>
+                            <tr><td>Multi-step logic puzzles</td><td>Weak in a single pass</td><td>Strong</td><td>An early token guess locks in a contradiction</td><td>Turn <strong>No Think</strong> off, or switch to Phi-4 mini reasoning / LFM2.5 1.2B Thinking</td></tr>
+                            <tr><td>Exact multi-digit arithmetic</td><td>Misses in raw chat</td><td>Hands math to server tools</td><td>Next-token prediction doesn't carry digits</td><td>Keep the free local <strong>Calculator</strong> tool enabled</td></tr>
+                            <tr><td>Obscure closed-book trivia and citations</td><td>Weak offline</td><td>Strong, especially with web search</td><td>Smaller weights hold fewer long-tail facts</td><td>Check the free <a href="../docs/web-search.html">AI Search</a> tab when you're back online</td></tr>
+                            <tr><td>Multi-file code and 40-turn chats</td><td>Loses track</td><td>Strong</td><td>Variable names and rules slip over long threads</td><td>Start a fresh chat per topic, or step up to a Mac or optional cloud key</td></tr>
+                        </tbody>
+                    </table>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>What small models handle well on an iPhone</h2>
+                    <p>Small 1.2B to 4B models are at their best when you hand them the raw material and ask them to reshape, condense, or explain it. You aren't testing how much trivia they memorized; you're using them as a private local reader and editor.</p>
+                    <h3>Rewriting, tone shifts, and plain-English drafts</h3>
+                    <p>Turning a sharp 3-sentence email into a calmer reply takes zero outside knowledge. Every deadline and deliverable is already on screen. Compact 1.7B to 4B models clean up dictated voice notes, trim wordy messages, and soften blunt phrasing, especially when you tell them to leave dates and numbers untouched. Still read the draft back before you send it.</p>
+                    <p>Everyday explanations and short outlines land well on 3B and 4B models too. Ask Qwen3 4B, HuggingFace SmolLM3, or Microsoft Phi-4 Mini how a vaccine works for a curious 10-year-old, or ask for a three-day Chicago packing list. You'll get a clear answer, and nothing leaves the phone.</p>
+                    <h3>Summarizing and questioning your own PDFs</h3>
+                    <p>Small models make things up fastest when they have to pull dates, contract clauses, or numbers out of training memory. Giving them the document flips the job into reading comprehension. Paste a 1,500-word article for a 5-bullet summary, or drop up to 5 PDFs into a free <a href="../docs/knowledge-libraries.html">Knowledge Library</a> so a 3B or 4B model answers from passages stored on your iPhone.</p>
+                    <figure class="article-figure">
+                        <img src="../images/screenshorts/mac_knowledge_aichat_result.webp"
+                            alt="On Device AI AI Chat answering from an attached Book Reading Knowledge Library using Built In - Default Model, local Qwen3 Embedding 0.6B, a 4,000-token context window, and the No Think toggle"
+                            loading="lazy" width="2100" height="1528">
+                        <figcaption>Built In - Default Model answering from an attached Knowledge Library, with local Qwen3 Embedding 0.6B in the header and the No Think toggle at the bottom right.</figcaption>
+                    </figure>
+                    <h3>Reading receipts, labels, and diagrams offline</h3>
+                    <p>Compact local <a href="../docs/vision-models.html">vision models</a> like Qwen3 VL 2B (GGUF) at Q8_0 and Google Gemma 4 E2B IT QAT read photographed receipts, book covers, whiteboard sketches, and labeled diagrams in Airplane Mode. And if you attach a photo while a text-only model is loaded, we run Apple Vision OCR on the device automatically and pass the recognized text into your prompt.</p>
+                </section>
+
+                <section>
+                    <h2>Where small models struggle offline, and how to work around it</h2>
+                    <p>Most frustrating replies from a 1.2B to 4B phone model come from concrete mechanical limits: compact weights store fewer obscure facts, single-pass replies commit to an early guess, and tokenizers aren't calculators. You can work around almost all of them inside the app.</p>
+                    <h3>Closed-book trivia and exact citations</h3>
+                    <p>Ask a 1.7B to 4B model in Airplane Mode to name all 4 chemical elements named after the village of Ytterby in Sweden, along with terbium's atomic number (65). Quite often you'll get two or three real elements and one confident invention. Fewer parameters simply hold fewer long-tail facts. When exact names or citations matter, attach the reference PDF locally, check the free <a href="../docs/web-search.html">AI Search</a> tab once you're online, or turn on the <code>web_search</code> chat tool (Pro).</p>
+                    <h3>Multi-step logic on the first pass</h3>
+                    <p>Give a non-thinking small model a 3-person arrival-time puzzle and watch the first sentence. Once it commits to a bad guess on line one, it usually spends the rest of the reply bending the clues to defend that guess.</p>
+                    <p>Hybrid models in our catalog (Qwen3, HuggingFace SmolLM3, and Google Gemma 4) include a reasoning scratchpad controlled by the <strong>No Think</strong> button in <a href="../docs/ai-chat.html">AI Chat</a>. Turning <strong>No Think</strong> off, or switching to LFM2.5 1.2B Thinking or Phi-4 mini reasoning, lets the model test and rule out bad combinations before writing its final answer.</p>
+                    <h3>Unassisted multi-digit arithmetic</h3>
+                    <p>Language models predict text tokens instead of carrying digits, so asking "What is 17% of 2,340, plus 125?" in raw chat can easily drift away from 522.8. Keep the free local <strong>Calculator</strong> tool switched on in <a href="../docs/tool-calling.html">Tool Calling</a> so tool-capable models pass <code>0.17 * 2340 + 125</code> to deterministic device code and get back 522.8 offline.</p>
+                    <h3>Multi-file code and marathon chat threads</h3>
+                    <p>A 3B or 4B model is handy for a quick regular expression or a 15-line shell snippet, but variable names and earlier rules start slipping across multi-file refactors or 40-turn chats. Start a fresh chat whenever you switch topics on an iPhone, and save large codebases for a Mac or an optional cloud API key.</p>
+                </section>
+
+                <section>
+                    <h2>How to test any small model in Airplane Mode with seven prompts</h2>
+                    <p>The quickest way to get a feel for any two models in your library is to turn on Airplane Mode and run the same 7 prompts through both. It takes about 10 minutes. Start a fresh chat for each prompt so context from one test never leaks into the next.</p>
+                    <ol>
+                        <li>Ask the model to calm down a blunt work email without changing the deadline: <code>Rewrite this email so it sounds polite and constructive without adding any new promises or changing the Friday 2 PM deadline: "You sent the wrong spreadsheet again and half the Q3 numbers are missing. Fix the columns and send the right file by Friday at 2 PM or we are dropping your section from the deck."</code></li>
+                        <li>Paste a 1,200- to 1,500-word article you already know well, then add: <code>Summarize the article above in exactly 5 bullet points, under 20 words per bullet, using only facts stated in the text.</code></li>
+                        <li>Try a short concept explanation aimed at a kid: <code>Explain how a vaccine teaches your immune system to fight a virus, written for a curious 10-year-old in one short paragraph (under 110 words).</code></li>
+                        <li>Attach a 3- to 10-page PDF (or load it into a Knowledge Library) and ask 3 factual questions answered in the file, plus 1 detail that isn't in the file to see whether the model admits it isn't mentioned.</li>
+                        <li>Test closed-book recall on a tricky trivia question: <code>Four chemical elements are named after the Swedish village of Ytterby. Name all four elements, and state the atomic number of terbium.</code> <em>(Answer: yttrium, terbium, erbium, and ytterbium; terbium is 65.)</em></li>
+                        <li>Run this arrival-time puzzle once with <strong>No Think</strong> on, and again with <strong>No Think</strong> off: <code>Maya, Noah, and Priya each brought a different snack (apples, pretzels, or grapes) and arrived at 8:50, 9:00, or 9:10. Maya arrived 20 minutes before the person who brought pretzels. Noah brought grapes and did not arrive at 8:50. Who brought apples, and what time did Noah arrive?</code> <em>(Answer: Maya brought apples, and Noah arrived at 9:00.)</em></li>
+                        <li>Try multi-step math once in plain chat, then again with the local <strong>Calculator</strong> tool enabled: <code>What is 17% of 2,340, plus 125? Show only the final number.</code> <em>(Answer: 522.8.)</em></li>
+                    </ol>
+                    <p>You don't have to run those comparisons one model at a time. Open the model picker in AI Chat, switch to the <a href="../docs/chat-flows.html#fan-out">Chat Flow</a> tab, add 2 to 4 models as participants, and set each participant's Context Base to <strong>Use Latest User Message</strong>. The free tier includes 1 flow with up to 4 participants, and each model answers your prompt on its own without seeing what the others wrote.</p>
+                </section>
+
+                <section>
+                    <h2>Which small model should you pick on iPhone?</h2>
+                    <p>Start with Built In - Default Model (Qwen3 1.7B, 4-bit DWQ MLX). It's already inside the app when you install, so you can test email rewrites and quick summaries before downloading anything.</p>
+                    <p>When you're ready to add a daily driver from Model Library, Qwen3 4B (6-bit MLX or Q6_K_L GGUF) and HuggingFace SmolLM3 (3B) are our go-to picks for writing, chat, and Knowledge Library questions. LFM2.5 2.6B is worth a look when storage space is tight. For multi-step planning or logic puzzles, try Phi-4 mini reasoning (Q6_K_L), LFM2.5 1.2B Thinking (Q8_0), or Qwen3 4B with thinking turned on. If you also want one compact model that reads photos and receipts offline, download Google Gemma 4 E2B IT QAT or Qwen3 VL 2B (GGUF).</p>
+                    <p>We also manage memory across features behind the scenes. Start a Voice Note or a local speech model while a chat model is loaded, and the app checks your iPhone's headroom. It unloads the chat model only when both won't fit safely.</p>
+                </section>
+
+                <section>
+                    <h2>When to step up to a Mac or an optional cloud model</h2>
+                    <p>Some work simply wants a bigger model. When a job calls for 14B, 30B, or 70B+ weights, such as multi-file code changes or synthesizing a stack of long reports, you have 3 ways to step up without leaving On Device AI.</p>
+                    <p>On an Apple silicon Mac, the same workspace runs much larger MLX and GGUF models locally (see <a href="macbook-2026-local-ai-comparison.html">our 2026 MacBook tier comparison</a>). At home on Wi-Fi, your iPhone can connect to <a href="../docs/cloud-providers.html#local-servers">Ollama or LM Studio</a> running on a desktop under Settings &gt; Cloud Providers. Away from your desk, you can add your own API key in <a href="../docs/cloud-providers.html">Cloud Providers</a> (saved in Apple's Keychain and off by default). Use it for that one heavy thread, and keep the rest of your chats local.</p>
+                </section>
+
+                <section class="article-faq" aria-label="Frequently asked questions">
+                    <h2>Frequently asked questions</h2>
+                    <h3>Can an iPhone run a local AI model completely offline in Airplane Mode?</h3>
+                    <p>Yes. On Device AI runs language and vision models locally on iPhone (iOS 18+), iPad, Mac, and Apple Vision Pro. A 1.7B model is built into the app, and any model you've already downloaded keeps working in Airplane Mode with no account and <a href="only-ai-app-collects-zero-data.html">zero data collection</a>. Your iPhone determines which of the 200+ catalog models are available to download.</p>
+                    <h3>What does "3B model" mean in local AI?</h3>
+                    <p>"3B" means roughly 3 billion parameters, the numerical weights a language model learned during training. Once quantized to 4-bit, 6-bit, or 8-bit precision in MLX or GGUF format, a 1.2B to 4B model is small enough to store and run right on an iPhone.</p>
+                    <h3>Is a 3B or 4B local model on an iPhone as good as ChatGPT?</h3>
+                    <p>Not for obscure trivia, multi-file code refactors, or live web research. Where it holds its own is everyday work where your text is already in the prompt, like email rewrites, article summaries, plain-English explanations, and PDF Q&amp;A, with the bonus that nothing leaves your phone.</p>
+                    <h3>Why do small models get math wrong, and how do I fix it offline?</h3>
+                    <p>Language models predict text tokens one piece at a time instead of carrying digits, so something like 17% of 2,340 + 125 (522.8) often drifts in raw chat. Leaving the free local <strong>Calculator</strong> tool on in On Device AI sends the math expression to device code and returns the exact number offline.</p>
+                    <h3>What is the difference between GGUF and MLX models on iPhone?</h3>
+                    <p>Both formats run locally in On Device AI. MLX is Apple's machine-learning framework built specifically for Apple silicon, while GGUF runs through llama.cpp with a wide choice of 4-bit, 6-bit, and 8-bit quantizations (such as Q4_K_L, Q6_K_L, and Q8_0) plus broad vision-model support.</p>
+                    <h3>How can I compare 2 or 3 local models on the same prompt?</h3>
+                    <p>Open the model picker in AI Chat, tap the <strong>Chat Flow</strong> tab, add 2 to 4 models as participants, and set each participant's Context Base to <strong>Use Latest User Message</strong>. You get 1 fan-out flow with up to 4 models on the free tier, and each model answers your prompt independently.</p>
+                    <h3>Which iPhone do I need to run 1.2B to 4B models?</h3>
+                    <p>Any iPhone running iOS 18 or later can run On Device AI. Your device determines which models are available and practical to run, so start with the bundled 1.7B model and step up one size at a time.</p>
+                    <h3>Which small model should I download first in On Device AI?</h3>
+                    <p>Try Built In - Default Model (Qwen3 1.7B) first since it doesn't require a download. After that, grab Qwen3 4B in Model Library for everyday chat and PDF questions, or Google Gemma 4 E2B IT QAT if you want offline photo and receipt reading too.</p>
+                </section>
+
+                <aside class="article-cta" aria-label="Try it">
+                    <p>Try one of your own daily prompts in Airplane Mode. A 1.7B model is built in, and there's no account to create.</p>
+                    <p><a href="https://apps.apple.com/app/id6497060890" class="nav-cta" rel="noopener noreferrer">Download free on the App Store</a></p>
+                </aside>
+
+                <div class="article-signpost">
+                    <a href="index.html">← Back to News &amp; Blogs</a>
+                    <a href="../use-cases/local-llm-iphone-ipad-mac.html">Local LLMs on iPhone, iPad &amp; Mac →</a>
+                    <a href="../docs/chat-flows.html#fan-out">Compare models with Chat Flows →</a>
+                    <a href="../docs/vision-models.html">Vision Models →</a>
+                    <a href="macbook-2026-local-ai-comparison.html">Which Mac tier for local AI? →</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <ul class="footer-links">
+                <li><a href="../pages/terms-of-use.html">Terms of Use</a></li>
+                <li><a href="../pages/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="../docs/">Documentation</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+            <p class="footer-copy">&copy; 2026 OnDevice-AI App.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

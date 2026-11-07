@@ -37,10 +37,6 @@ Interface languages: English, Dutch, French, German, Italian, Japanese, Spanish,
 - Inference engines: GGUF through llama.cpp and MLX.
 - Example model families: Llama, Gemma, Qwen, DeepSeek, Phi, Mistral, and other open model families available in the catalog.
 - Device capability affects which models are visible and practical to run.
-- Model Hardware & RAM Compatibility Matrix:
-  - 8GB RAM Devices (M1/M2/M3 Mac, iPhone 15 Pro, iPhone 16): Runs 1B-3B models (e.g., Llama-3-3B, Qwen-2.5-3B, Phi-3.5)
-  - 16GB-24GB RAM Devices (Mac Studio, MacBooks): Runs 7B-14B models (e.g., Llama-3.1-8B, Gemma-2-9B, Qwen-2.5-14B)
-  - 36GB+ RAM Devices: Runs 32B+ models (e.g., Qwen-2.5-32B, DeepSeek-Coder-33B)
 
 ## Core functions
 
@@ -297,6 +293,7 @@ Answer: Yes. On Device AI supports Apple Shortcuts-oriented workflows for notes,
 - Apple Vision Pro local AI: https://ondevice-ai.app/use-cases/apple-vision-pro-local-ai.html
 - News archive: https://ondevice-ai.app/news/
 - News feed: https://ondevice-ai.app/feed.xml
+- Practical 2026 guide to 1.2B to 4B local LLMs on iPhone, 9 catalog MLX/GGUF builds, common offline limits, local tool fixes, and 7 Airplane Mode prompts to try: https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html
 - Exporting transcripts, recordings, chats, and Knowledge Libraries from On Device AI, with device backups and current export gaps: https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html
 - On Device AI compared with MacWhisper, Superwhisper, and Otter.ai, local transcription versus dictation versus cloud meeting notes versus on-device searchable notes: https://ondevice-ai.app/news/on-device-ai-vs-macwhisper-superwhisper.html
 - Duck.ai compared with fully local AI, anonymity versus confidentiality: https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html
