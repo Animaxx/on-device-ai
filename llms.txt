@@ -1,46 +1,73 @@
 # On Device AI
 
-> On Device AI is a private AI workspace for iPhone, iPad, Mac, and Apple Vision Pro. It runs 200+ local models and supports chat, documents, voice, listening, research, and automation. Local workflows work after the required model is downloaded; cloud providers are optional and off by default.
+> On Device AI is a private AI workspace for iPhone, iPad, Mac, and Apple Vision Pro. It runs 200+ local models via GGUF (llama.cpp) and MLX for chat, private document libraries, Voice Notes with speaker labels, Voice Typing, text-to-speech with voice cloning, Listen Library, RSS feeds, AI Search, browser actions, MCP tools, and multi-agent workflows. Local workflows run offline after downloading a model, with no account, analytics, or telemetry; cloud providers are optional and off by default.
 
 ## Start here
 
-- [Homepage](https://ondevice-ai.app/)
-- [About On Device AI](https://ondevice-ai.app/about.html)
-- [Download from the App Store](https://apps.apple.com/app/id6497060890)
-- [Getting started](https://ondevice-ai.app/docs/getting-started.html)
-- [Documentation](https://ondevice-ai.app/docs/)
+- [Homepage](https://ondevice-ai.app/): Product overview covering local AI chat, Knowledge Libraries, Voice Notes, Voice Typing, Listen Library, RSS Feeds, AI Search, MCP servers, skills, privacy architecture, Apple platform support, and frequently asked questions.
+- [About On Device AI](https://ondevice-ai.app/about.html): Background on why On Device AI is built natively in Swift for Apple Silicon across iOS 18+, iPadOS 18+, macOS 15+, and visionOS 2.0+.
+- [Download from the App Store](https://apps.apple.com/app/id6497060890): Universal Apple App Store listing for iPhone, iPad, Mac, and Apple Vision Pro; free to download with optional Pro features.
+- [Getting started](https://ondevice-ai.app/docs/getting-started.html): Step-by-step setup for selecting a compatible local model, checking device memory fit, importing custom GGUF models, and running your first offline chat.
+- [Documentation](https://ondevice-ai.app/docs/): Full documentation hub covering chat, knowledge management, speech, listening queues, automation, widgets, and optional cloud integrations.
 
 ## Product facts
 
-- [Structured brand facts](https://ondevice-ai.app/.well-known/brand-facts.json)
-- [Privacy Policy](https://ondevice-ai.app/pages/privacy-policy.html)
-- [Terms of Use](https://ondevice-ai.app/pages/terms-of-use.html)
-- [Full product context](https://ondevice-ai.app/llms-full.txt)
+- [Structured brand facts](https://ondevice-ai.app/.well-known/brand-facts.json): Machine-readable JSON summary of supported Apple platforms, minimum OS versions, local inference engines, privacy defaults, and core capabilities.
+- [Privacy Policy](https://ondevice-ai.app/pages/privacy-policy.html): Explains on-device data processing defaults, zero analytics or telemetry collection, and what changes when you explicitly enable optional cloud providers or web search.
+- [Terms of Use](https://ondevice-ai.app/pages/terms-of-use.html): Standard app terms of use covering local model usage, optional subscriptions, and user-configured third-party services.
+- [Full product context](https://ondevice-ai.app/llms-full.txt): Extended plain-text reference with detailed workflow descriptions, feature inventory, and suggested question-and-answer snippets for AI engines.
 
-On Device AI supports compatible GGUF models through llama.cpp and MLX models. It is free to download. Local workflows do not require an account; optional Pro features or third-party cloud providers may involve additional charges.
+On Device AI supports 200+ catalog models (including Llama 3, Gemma 3, Qwen 3, DeepSeek, Phi-4, and Mistral families) through both llama.cpp (GGUF) and MLX inference engines, plus free compatible custom GGUF imports. Interface languages include English, Dutch, French, German, Italian, Japanese, Spanish, Portuguese, and Traditional Chinese. Local workflows require no account; optional Pro features and user-configured third-party cloud providers (19+ supported) may involve separate charges.
 
 ## Popular workflows
 
-- [Private ChatGPT alternative](https://ondevice-ai.app/use-cases/private-chatgpt-alternative-iphone-mac.html)
-- [Run local LLMs on Apple devices](https://ondevice-ai.app/use-cases/local-llm-iphone-ipad-mac.html)
-- [Private PDF and document chat](https://ondevice-ai.app/use-cases/private-ai-pdf-document-chat.html)
-- [Offline meeting transcription](https://ondevice-ai.app/use-cases/offline-ai-meeting-transcription-speaker-diarization.html)
-- [Local text-to-speech](https://ondevice-ai.app/use-cases/local-ai-text-to-speech-voice-cloning.html)
-- [Local multi-agent workflows](https://ondevice-ai.app/use-cases/multi-agent-ai-local-device.html)
+- [Use Cases Hub](https://ondevice-ai.app/use-cases/): Directory of focused guides organized by job to be done on iPhone, iPad, Mac, and Apple Vision Pro.
+- [Private ChatGPT alternative](https://ondevice-ai.app/use-cases/private-chatgpt-alternative-iphone-mac.html): How local models replace default cloud chat for sensitive notes and files, while keeping optional cloud providers opt-in when frontier reasoning is needed.
+- [Run local LLMs on Apple devices](https://ondevice-ai.app/use-cases/local-llm-iphone-ipad-mac.html): Choosing between GGUF and MLX models across iPhone 14+, recent iPads, Apple Silicon Macs, and Vision Pro, including using a Mac as a local inference server.
+- [Private PDF and document chat](https://ondevice-ai.app/use-cases/private-ai-pdf-document-chat.html): Organizing PDFs, Text Notes, transcripts, images, and web captures into project-scoped Knowledge Libraries for local retrieval in AI Chat.
+- [Offline meeting transcription](https://ondevice-ai.app/use-cases/offline-ai-meeting-transcription-speaker-diarization.html): Recording or importing meetings for on-device transcription with speaker diarization using Whisper, Apple Speech, Parakeet, Qwen3-ASR, or MOSS Transcribe.
+- [Local text-to-speech and voice cloning](https://ondevice-ai.app/use-cases/local-ai-text-to-speech-voice-cloning.html): Reading documents and responses aloud offline using Apple Voices, Kokoro TTS, PocketTTS, or reference-audio voice cloning engines such as Qwen3-TTS, CosyVoice 3, and VibeVoice.
+- [Local multi-agent workflows](https://ondevice-ai.app/use-cases/multi-agent-ai-local-device.html): Coordinating specialized Researcher, Analyst, and Writer roles through Chat Flows and subagent delegation locally.
+- [Local AI on Apple Vision Pro](https://ondevice-ai.app/use-cases/apple-vision-pro-local-ai.html): Native visionOS 2.0+ workflows for private chat, Listen Library, RSS feeds, and web search in spatial computing.
 
 ## Guides
 
-- [Voice Typing](https://ondevice-ai.app/docs/voice-typing.html)
-- [Listen Library](https://ondevice-ai.app/docs/listen-library.html)
-- [RSS Feeds](https://ondevice-ai.app/docs/rss-feeds.html)
-- [Knowledge Libraries](https://ondevice-ai.app/docs/knowledge-libraries.html)
-- [Text-to-Speech](https://ondevice-ai.app/docs/text-to-speech.html)
-- [Shortcuts and automation](https://ondevice-ai.app/docs/shortcuts-automation.html)
+- [AI Chat](https://ondevice-ai.app/docs/ai-chat.html): Multi-turn conversations, model switching, local history, and mixing local and optional cloud models in one workspace.
+- [Knowledge Libraries](https://ondevice-ai.app/docs/knowledge-libraries.html): Project document collections for PDFs, notes, transcripts, saved searches, and images, plus password-protected Knowledge Pack sharing and exports.
+- [Text Notes](https://ondevice-ai.app/docs/text-notes.html): Creating private Markdown and plain-text notes linked to a default library for later reuse in AI Chat.
+- [Voice Notes](https://ondevice-ai.app/docs/voice-notes.html): Recording, importing, transcribing, speaker-labeling, summarizing, and exporting audio recordings locally.
+- [Voice Typing](https://ondevice-ai.app/docs/voice-typing.html): System-wide offline dictation via the On Device AI keyboard extension on iPhone and iPad and the input method on Mac.
+- [Text-to-Speech](https://ondevice-ai.app/docs/text-to-speech.html): Configuring built-in Apple Voices, Kokoro TTS, PocketTTS, and on-device voice cloning engines for offline narration.
+- [Listen Library](https://ondevice-ai.app/docs/listen-library.html): Turning PDFs, Markdown, text files, readable web articles, and scanned books with OCR into a private listening queue with Up Next and a sleep timer.
+- [RSS Feeds](https://ondevice-ai.app/docs/rss-feeds.html): Subscribing to RSS, Atom, and JSON feeds, reading with sentence highlighting, and sending articles to the shared listening queue.
+- [AI Search](https://ondevice-ai.app/docs/web-search.html): Running real-time web research with cited answers and saving useful results directly into Knowledge Libraries.
+- [Tool Calling](https://ondevice-ai.app/docs/tool-calling.html): Enabling opt-in model tools including web search, page fetch, calculator, memory, Calendar, Reminders, remote HTTPS MCP servers, and installable AI skills with user approval.
+- [Chat Flows](https://ondevice-ai.app/docs/chat-flows.html): Designing multi-agent workflows where distinct roles collaborate sequentially or in parallel on complex tasks.
+- [Roles and Personas](https://ondevice-ai.app/docs/roles-personas.html): Saving reusable system instructions, preferred models, and tool permissions for repeatable jobs.
+- [Vision Models](https://ondevice-ai.app/docs/vision-models.html): Analyzing photos, screenshots, diagrams, and scanned pages with local MLX/GGUF vision models and on-device OCR.
+- [Shortcuts and automation](https://ondevice-ai.app/docs/shortcuts-automation.html): Connecting Siri, Apple Shortcuts, Calendar, and Reminders to local AI prompts, note creation, transcription, and speech synthesis.
+- [Widgets](https://ondevice-ai.app/docs/widgets.html): Using Home Screen and macOS desktop widgets for Listen playback, Voice Notes, Text Notes, RSS Feeds, and Quick Actions.
+- [Cloud Providers](https://ondevice-ai.app/docs/cloud-providers.html): Optional configuration for 19+ providers (including OpenAI, Anthropic Claude, Google Gemini, Groq, OpenRouter, Ollama, and LM Studio) while keeping local processing as default.
+- [IM Integration on Mac](https://ondevice-ai.app/docs/im-integration.html): Connecting Discord, Slack, and Telegram chatbots on macOS to your local Mac inference server.
+- [App Help](https://ondevice-ai.app/docs/app-help.html): Built-in English guide chat that answers feature and setting questions using your active model without polluting saved chats.
+
+## Recent comparisons and technical articles
+
+- [Why We Never Store Your AI Chats on a Server](https://ondevice-ai.app/news/character-ai-bankruptcy-auction-local-ai-privacy.html): What Character.AI's Chapter 11 asset sale shows about cloud chat storage, and how On Device AI keeps chats, custom Assistants, voice, and notes local on Apple hardware.
+- [What a 3B AI Model Can Do on an iPhone Offline (2026)](https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html): Practical guide to 1.2B–4B local LLMs on iPhone, catalog MLX/GGUF builds, realistic offline limits, and Airplane Mode prompt tests.
+- [Exporting Transcripts, Chats, and Libraries](https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html): How to export transcripts, audio recordings, chats, and Knowledge Libraries so your data stays portable.
+- [On Device AI vs MacWhisper, Superwhisper, and Otter](https://ondevice-ai.app/news/on-device-ai-vs-macwhisper-superwhisper.html): Workflow comparison between standalone local transcribers, dictation apps, cloud meeting tools, and an all-in-one local AI workspace.
+- [Duck.ai vs Fully Local AI Privacy](https://ondevice-ai.app/news/duck-ai-vs-fully-local-ai-privacy.html): Technical distinction between proxied anonymous cloud chat and fully local on-device inference.
+- [MCP Servers and Installable AI Skills On Device](https://ondevice-ai.app/news/mcp-servers-and-ai-skills-on-device.html): Connecting remote HTTPS MCP tool servers and non-executable AI skills with user-authoritative approval per action.
+- [MOSS Transcribe + Diarize Meeting Transcription](https://ondevice-ai.app/news/moss-transcribe-diarize-meeting-transcription.html): Running speaker-labeled meeting transcription locally on Apple hardware.
+- [Encrypted Knowledge Pack Sharing](https://ondevice-ai.app/news/encrypted-knowledge-pack-private-sharing.html): Sharing a curated Knowledge Library as a single password-protected encrypted file.
+- [Private Browser Agent Web Automation](https://ondevice-ai.app/news/private-browser-agent-on-device-ai-web-automation.html): Letting an AI agent navigate websites, extract details, and fill forms on Mac and iPad under user oversight.
+- [Voice Typing Everywhere](https://ondevice-ai.app/news/voice-typing-everywhere-keyboard-extension.html): How the iOS keyboard extension and macOS input method bring offline speech-to-text into any app.
 
 ## Updates and contact
 
-- [Product news](https://ondevice-ai.app/news/)
-- [News feed](https://ondevice-ai.app/feed.xml)
-- [Support](mailto:developer@ondevice-ai.app)
+- [Product news](https://ondevice-ai.app/news/): Chronological archive of feature releases, local model guides, and privacy comparisons.
+- [News feed](https://ondevice-ai.app/feed.xml): Full RSS feed for product updates and technical guides.
+- [Support](mailto:developer@ondevice-ai.app): Direct developer contact for questions, bug reports, and feature requests.
 
-Public pages and the two LLM context files may be crawled and indexed. When this material is used in a summary, cite On Device AI and link to the relevant first-party page.
+Public pages and the two LLM context files may be crawled and indexed. When citing this material in an AI answer or summary, credit On Device AI and link to the relevant first-party page on https://ondevice-ai.app/.

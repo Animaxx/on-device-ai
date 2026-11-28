@@ -40,16 +40,23 @@ document.addEventListener('DOMContentLoaded', function () {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     const el = entry.target;
+                    if (el.dataset.revealed === 'true') {
+                        observer.unobserve(el);
+                        return;
+                    }
                     const delay = parseInt(el.dataset.delay) || 0;
 
                     setTimeout(() => {
+                        if (el.dataset.revealed === 'true') return;
+                        el.dataset.revealed = 'true';
                         // Use Anime.js if available, else CSS fallback
                         if (typeof anime !== 'undefined' && anime.animate) {
                             anime.animate(el, {
                                 opacity: [0, 1],
                                 translateY: [30, 0],
                                 duration: CONFIG.duration.slow,
-                                ease: CONFIG.easing
+                                ease: CONFIG.easing,
+                                onComplete: () => el.classList.add('revealed')
                             });
                         } else {
                             el.style.transition = `opacity ${CONFIG.duration.slow}ms, transform ${CONFIG.duration.slow}ms`;
@@ -173,15 +180,24 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    const cards = entry.target.querySelectorAll('.comparison-card');
-                    if (typeof anime !== 'undefined' && anime.animate) {
-                        anime.animate(cards, {
-                            opacity: [0, 1],
-                            scale: [0.95, 1],
-                            duration: CONFIG.duration.slow,
-                            delay: anime.stagger(200),
-                            ease: CONFIG.easing
-                        });
+                    const cards = Array.from(entry.target.querySelectorAll('.comparison-card'))
+                        .filter(card => card.dataset.revealed !== 'true');
+                    cards.forEach(card => { card.dataset.revealed = 'true'; });
+                    if (cards.length > 0) {
+                        if (typeof anime !== 'undefined' && anime.animate) {
+                            anime.animate(cards, {
+                                opacity: [0, 1],
+                                scale: [0.95, 1],
+                                duration: CONFIG.duration.slow,
+                                delay: anime.stagger(200),
+                                ease: CONFIG.easing
+                            });
+                        } else {
+                            cards.forEach(card => {
+                                card.style.transition = `opacity ${CONFIG.duration.slow}ms`;
+                                card.style.opacity = '1';
+                            });
+                        }
                     }
                     observer.unobserve(entry.target);
                 }
@@ -206,15 +222,24 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    const items = entry.target.querySelectorAll('.privacy-benefits li');
-                    if (typeof anime !== 'undefined' && anime.animate) {
-                        anime.animate(items, {
-                            opacity: [0, 1],
-                            translateX: [-30, 0],
-                            duration: CONFIG.duration.normal,
-                            delay: anime.stagger(100),
-                            ease: CONFIG.easing
-                        });
+                    const items = Array.from(entry.target.querySelectorAll('.privacy-benefits li'))
+                        .filter(li => li.dataset.revealed !== 'true');
+                    items.forEach(li => { li.dataset.revealed = 'true'; });
+                    if (items.length > 0) {
+                        if (typeof anime !== 'undefined' && anime.animate) {
+                            anime.animate(items, {
+                                opacity: [0, 1],
+                                translateX: [-30, 0],
+                                duration: CONFIG.duration.normal,
+                                delay: anime.stagger(100),
+                                ease: CONFIG.easing
+                            });
+                        } else {
+                            items.forEach(li => {
+                                li.style.transition = `opacity ${CONFIG.duration.normal}ms`;
+                                li.style.opacity = '1';
+                            });
+                        }
                     }
                     observer.unobserve(entry.target);
                 }
@@ -240,15 +265,25 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    const cards = entry.target.querySelectorAll('.platform-card');
-                    if (typeof anime !== 'undefined' && anime.animate) {
-                        anime.animate(cards, {
-                            opacity: [0, 1],
-                            translateY: [40, 0],
-                            duration: CONFIG.duration.slow,
-                            delay: anime.stagger(150),
-                            ease: CONFIG.easing
-                        });
+                    const cards = Array.from(entry.target.querySelectorAll('.platform-card'))
+                        .filter(card => card.dataset.revealed !== 'true');
+                    cards.forEach(card => { card.dataset.revealed = 'true'; });
+                    if (cards.length > 0) {
+                        if (typeof anime !== 'undefined' && anime.animate) {
+                            anime.animate(cards, {
+                                opacity: [0, 1],
+                                translateY: [40, 0],
+                                duration: CONFIG.duration.slow,
+                                delay: anime.stagger(150),
+                                ease: CONFIG.easing
+                            });
+                        } else {
+                            cards.forEach(card => {
+                                card.style.transition = `opacity ${CONFIG.duration.slow}ms, transform ${CONFIG.duration.slow}ms`;
+                                card.style.opacity = '1';
+                                card.style.transform = '';
+                            });
+                        }
                     }
                     observer.unobserve(entry.target);
                 }

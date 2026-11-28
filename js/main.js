@@ -96,6 +96,22 @@ document.addEventListener('DOMContentLoaded', function () {
     // ======================================
     // Smooth Scroll for Anchor Links
     // ======================================
+    function revealSectionImmediately(section) {
+        if (!section) return;
+        const container = section.closest('section') || section;
+        if (container.classList.contains('reveal')) {
+            container.classList.add('revealed');
+            container.style.opacity = '1';
+            container.style.transform = 'none';
+        }
+        container.querySelectorAll('.reveal, .comparison-card, .privacy-benefits li, .platform-card').forEach(el => {
+            el.dataset.revealed = 'true';
+            el.classList.add('revealed');
+            el.style.opacity = '1';
+            el.style.transform = '';
+        });
+    }
+
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             const targetId = this.getAttribute('href');
@@ -103,6 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const target = document.querySelector(targetId);
             if (target) {
                 e.preventDefault();
+                revealSectionImmediately(target);
                 const headerOffset = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--header-height')) || 64;
                 const top = target.getBoundingClientRect().top + window.scrollY - headerOffset;
                 window.scrollTo({ top, behavior: 'smooth' });
@@ -113,26 +130,41 @@ document.addEventListener('DOMContentLoaded', function () {
     // ======================================
     // FAQ Accordion
     // ======================================
-    document.querySelectorAll('.faq-question').forEach(btn => {
+    document.querySelectorAll('.faq-question').forEach((btn, idx) => {
+        const item = btn.closest('.faq-item');
+        const answer = item ? item.querySelector('.faq-answer') : null;
+        if (answer && !answer.id) {
+            answer.id = 'faq-answer-' + (idx + 1);
+        }
+        if (answer) {
+            btn.setAttribute('aria-controls', answer.id);
+        }
+        if (!btn.hasAttribute('aria-expanded')) {
+            btn.setAttribute('aria-expanded', item && item.classList.contains('active') ? 'true' : 'false');
+        }
+
         btn.addEventListener('click', function () {
-            const item = this.closest('.faq-item');
-            const answer = item.querySelector('.faq-answer');
+            if (!item || !answer) return;
             const isActive = item.classList.contains('active');
 
             // Close all other items
             document.querySelectorAll('.faq-item.active').forEach(openItem => {
                 if (openItem !== item) {
                     openItem.classList.remove('active');
+                    const openBtn = openItem.querySelector('.faq-question');
+                    if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
                     const openAnswer = openItem.querySelector('.faq-answer');
-                    openAnswer.style.maxHeight = null;
+                    if (openAnswer) openAnswer.style.maxHeight = null;
                 }
             });
 
             if (isActive) {
                 item.classList.remove('active');
+                this.setAttribute('aria-expanded', 'false');
                 answer.style.maxHeight = null;
             } else {
                 item.classList.add('active');
+                this.setAttribute('aria-expanded', 'true');
                 answer.style.maxHeight = answer.scrollHeight + 'px';
             }
         });
@@ -230,88 +262,5 @@ document.addEventListener('DOMContentLoaded', function () {
                 }, 2000);
             });
         });
-    }
-
-    // ======================================
-    // Hero Auto-Rotating Title
-    // ======================================
-    const rotatingTextEl = document.getElementById('rotating-text');
-    if (rotatingTextEl) {
-        const phrases = [
-            // Privacy & Security
-            { text: "Secure Data Vault.", gradient: "gradient-private" },
-            { text: "Customizable Knowledge Assistant.", gradient: "gradient-private" },
-            { text: "100% Private Co-Pilot.", gradient: "gradient-private" },
-            // Knowledge Management
-            { text: "Interactive Second Brain.", gradient: "gradient-research" },
-            { text: "Private Document Analyst.", gradient: "gradient-research" },
-            { text: "Personal Knowledge Engine.", gradient: "gradient-research" },
-            // Voice & Audio (STT + TTS)
-            { text: "Secure Meeting Scribe.", gradient: "gradient-meeting" },
-            { text: "Offline Audio Narrator.", gradient: "gradient-meeting" },
-            { text: "Private Voice Transcriber.", gradient: "gradient-meeting" },
-            { text: "Local Dictation Engine.", gradient: "gradient-meeting" },
-            // Productivity & Automation
-            { text: "Personal AI Task Force.", gradient: "gradient-workforce" },
-            { text: "Automated Workflow Engine.", gradient: "gradient-workforce" },
-            { text: "Always-On Knowledge Worker.", gradient: "gradient-workforce" },
-            // Technical / Power User
-            { text: "Personal LLM Command Center.", gradient: "gradient-workforce" },
-            { text: "Uncensored AI Laboratory.", gradient: "gradient-research" },
-            { text: "Local Model Playground.", gradient: "gradient-companion" },
-            // Hardware / Apple Ecosystem
-            { text: "Native Apple Intelligence.", gradient: "gradient-companion" },
-            // Financial / Independence
-            { text: "Unlimited Local Intelligence.", gradient: "gradient-companion" },
-            { text: "Self-Hosted AI Platform.", gradient: "gradient-private" }
-        ];
-        const gradientClasses = phrases.map(phrase => phrase.gradient);
-        let currentPhraseIndex = 0;
-        let isDeleting = true;
-        let charIndex = phrases[currentPhraseIndex].text.length; // start fully typed out
-
-        function setRotatingGradient(index) {
-            rotatingTextEl.classList.remove(...gradientClasses);
-            rotatingTextEl.classList.add(phrases[index].gradient);
-        }
-        
-        setRotatingGradient(currentPhraseIndex);
-
-        // Wait 2 seconds before starting the rotation
-        setTimeout(() => {
-            typeEffect();
-        }, 2000);
-
-        function typeEffect() {
-            const currentPhrase = phrases[currentPhraseIndex].text;
-            
-            if (isDeleting) {
-                // Remove char
-                rotatingTextEl.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-            } else {
-                // Add char
-                rotatingTextEl.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-            }
-
-            let typeSpeed = isDeleting ? 30 : 60; // Faster deleting, normal typing
-
-            // If word is complete
-            if (!isDeleting && charIndex === currentPhrase.length) {
-                // Pause at end
-                typeSpeed = 2000;
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                // Move to next word
-                currentPhraseIndex = (currentPhraseIndex + 1) % phrases.length;
-                setRotatingGradient(currentPhraseIndex);
-                // Pause before typing next word
-                typeSpeed = 500;
-            }
-
-            setTimeout(typeEffect, typeSpeed);
-        }
     }
 });

@@ -151,10 +151,6 @@
     50% { opacity: 1; }
 }
 
-.blocked-indicator {
-    animation: blockedFlash 2s ease-in-out infinite;
-}
-
 /* --- Stagger Helper Classes --- */
 .stagger-1 { --stagger-delay: 0ms; }
 .stagger-2 { --stagger-delay: 100ms; }

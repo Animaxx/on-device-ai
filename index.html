@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-itunes-app" content="app-id=6497060890">
 
-    <title>Private ChatGPT Alternative: Local AI for Mac, iPhone, iPad | On Device AI</title>
+    <title>On Device AI — Private Local AI for Mac, iPhone &amp; iPad</title>
     <meta name="description"
         content="Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.">
     <meta name="keywords"
@@ -20,27 +20,27 @@
     <meta property="og:site_name" content="On Device AI">
     <meta property="og:url" content="https://ondevice-ai.app/">
     <meta property="og:title"
-        content="Private ChatGPT Alternative: Local AI for Mac, iPhone, iPad | On Device AI">
+        content="On Device AI — Private Local AI for Mac, iPhone &amp; iPad">
     <meta property="og:description"
         content="Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.">
-    <meta property="og:image" content="https://ondevice-ai.app/images/hero_ecosystem.webp">
-    <meta property="og:image:width" content="640">
-    <meta property="og:image:height" content="640">
+    <meta property="og:image" content="https://ondevice-ai.app/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://ondevice-ai.app/">
     <meta name="twitter:title"
-        content="Private ChatGPT Alternative: Local AI for Mac, iPhone, iPad | On Device AI">
+        content="On Device AI — Private Local AI for Mac, iPhone &amp; iPad">
     <meta name="twitter:description"
         content="Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.">
-    <meta name="twitter:image" content="https://ondevice-ai.app/images/hero_ecosystem.webp">
+    <meta name="twitter:image" content="https://ondevice-ai.app/images/og-image.jpg">
 
-    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="canonical" href="https://ondevice-ai.app/">
     <link rel="alternate" hreflang="en" href="https://ondevice-ai.app/">
     <link rel="alternate" hreflang="x-default" href="https://ondevice-ai.app/">
-    <link rel="preload" as="image" href="images/screenshorts/mac_aichat_subagent_result.webp" fetchpriority="high" type="image/webp">
+    <link rel="preload" as="image" href="images/screenshots/mac_aichat_subagent_result.webp" fetchpriority="high" type="image/webp">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,8 +48,17 @@
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css?v=1.47.0">
-    <link rel="stylesheet" href="css/animations.css">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="css/styles.css?v=1.56.0">
+    <link rel="stylesheet" href="css/animations.css?v=1.56.0">
 
     <!-- JSON-LD: SoftwareApplication -->
     <script type="application/ld+json">
@@ -63,11 +72,12 @@
         "operatingSystem": ["iOS 18+", "iPadOS 18+", "macOS 15+", "visionOS 2.0+"],
         "applicationCategory": "UtilitiesApplication",
         "applicationSubCategory": "Artificial Intelligence, Local LLM Tool",
-        "description": "Private AI assistant for Apple devices with local models, a Listen Library for documents and RSS feeds, Knowledge Libraries, Text Notes, Voice Notes, text-to-speech, AI Search, widgets, automation, and optional cloud providers.",
+        "description": "Chat, transcribe, and listen privately on Apple devices. Private AI workspace with 200+ local models, Listen Library, RSS feeds, Knowledge Libraries, Text Notes, Voice Notes, Voice Typing, text-to-speech, AI Search, MCP tools, widgets, and optional cloud providers.",
+        "dateModified": "2026-11-23",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "downloadUrl": "https://apps.apple.com/app/id6497060890",
         "publisher": { "@id": "https://ondevice-ai.app/#organization" },
-        "screenshot": "https://ondevice-ai.app/images/phone_screen.webp",
+        "screenshot": "https://ondevice-ai.app/images/og-image.jpg",
         "featureList": [
             "Private local AI processing",
             "Voice-to-Text Transcription",
@@ -86,7 +96,13 @@
             "RSS, Atom, and JSON feed subscriptions",
             "On-device OCR for scanned books and photographed pages",
             "App Help guide chat",
-            "Home-screen widgets for Listen, Voice Note, Text Note, and Quick Actions"
+            "Home-screen widgets for Listen, Voice Note, Text Note, and Quick Actions",
+            "Voice Typing keyboard for iPhone and iPad and input method for Mac",
+            "Browser agent for websites and forms",
+            "Remote MCP servers and installable AI skills with tool approval",
+            "On-device voice cloning",
+            "Encrypted Knowledge Pack sharing",
+            "Export transcripts, chats, and libraries"
         ]
     }
     </script>
@@ -101,7 +117,7 @@
                 "name": "What is On Device AI and how does it work?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "On Device AI runs 200+ language models (Llama 3, Gemma 3, Qwen 3, DeepSeek, Phi-4, Mistral) directly on your iPhone, iPad, Mac, or Vision Pro using GGUF and MLX inference engines. All processing happens on your device with zero data collection. No internet required for core features."
+                    "text": "On Device AI runs 200+ language models (Llama 3, Gemma 3, Qwen 3, DeepSeek, Phi-4, Mistral) directly on your iPhone, iPad, Mac, or Vision Pro using GGUF and MLX inference engines. With a local model, processing happens on your device and the app collects no analytics. Core features work offline after a model download."
                 }
             },
             {
@@ -133,7 +149,7 @@
                 "name": "What devices are compatible?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "iPhone 14 and newer, iPad mini 7th gen and newer, iPad Air 5th gen and newer, iPad Pro 3rd gen and newer, iPad 11th gen and newer, all Apple Silicon Macs, and Apple Vision Pro. Devices with 6GB+ RAM provide optimal performance."
+                    "text": "iPhone 14 and newer, iPad mini 7th gen and newer, iPad Air 5th gen and newer, iPad Pro 3rd gen and newer, iPad 11th gen and newer, all Apple Silicon Macs, and Apple Vision Pro. Larger models need more memory, so the models you can run depend on your device."
                 }
             },
             {
@@ -181,7 +197,7 @@
                 "name": "Does On Device AI support vision models?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Local vision models using both MLX and GGUF engines, plus cloud vision APIs as opt-in. Analyze photos, screenshots, diagrams, and documents with OCR text extraction, all processed on your device."
+                    "text": "Yes. Local vision models run on both MLX and GGUF engines, and cloud vision APIs are available as an opt-in. Analyze photos, screenshots, diagrams, and documents with OCR text extraction; with a local model, images are processed on your device."
                 }
             },
             {
@@ -189,7 +205,7 @@
                 "name": "Is On Device AI more private than ChatGPT?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. ChatGPT sends your data to OpenAI's servers for processing. On Device AI runs models directly on your hardware. No data collection, no accounts, no analytics, no telemetry. Your conversations never leave your device during local processing. Cloud-first assistants can offer stronger frontier reasoning, while On Device AI prioritizes local control and offline workflows."
+                    "text": "For local workflows, yes. On Device AI runs models directly on your hardware, so your prompts and files are processed on your device instead of a remote server. Local use needs no account, and the app has no analytics or telemetry. Cloud-first assistants can offer stronger frontier reasoning, while On Device AI prioritizes local control and offline workflows."
                 }
             },
             {
@@ -205,7 +221,7 @@
                 "name": "Can it transcribe audio with speaker identification?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. Voice transcription includes speaker diarization, which identifies who said what during meetings, interviews, and conversations. It runs on-device using a Whisper-based speech-to-text engine. No audio is sent externally."
+                    "text": "Yes. Voice transcription includes speaker diarization, which identifies who said what during meetings, interviews, and conversations. It runs on your device with a choice of speech engines, including Whisper, Apple Speech, Parakeet, Qwen3-ASR, and MOSS Transcribe. No audio is sent externally."
                 }
             },
             {
@@ -213,7 +229,7 @@
                 "name": "Does On Device AI have text-to-speech?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. On Device AI offers three on-device text-to-speech engines: Apple Voices for built-in, multilingual speech; Kokoro TTS for neural speech after a one-time download; and PocketTTS for low-latency English speech with Pro. Use them to read PDFs, articles, or AI responses aloud without an internet connection."
+                    "text": "Yes. On Device AI includes on-device text-to-speech engines: Apple Voices for built-in, multilingual speech; Kokoro TTS for neural speech after a one-time download; and PocketTTS for low-latency English speech with Pro. Voice cloning engines such as Qwen3-TTS, CosyVoice 3, and VibeVoice can speak in a voice from your own reference audio, depending on your device and Pro. Use them to read PDFs, articles, or AI responses aloud without an internet connection. See the text-to-speech guide for details."
                 }
             },
             {
@@ -252,6 +268,8 @@
         "url": "https://ondevice-ai.app/",
         "name": "On Device AI",
         "alternateName": "On-Device AI: Private Suite",
+        "description": "Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.",
+        "dateModified": "2026-11-23",
         "inLanguage": "en",
         "publisher": { "@id": "https://ondevice-ai.app/#organization" }
     }
@@ -264,7 +282,13 @@
         "@id": "https://ondevice-ai.app/#organization",
         "name": "On Device AI",
         "url": "https://ondevice-ai.app",
-        "logo": "https://ondevice-ai.app/images/icon.png",
+        "description": "Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://ondevice-ai.app/images/icon.png",
+            "width": 512,
+            "height": 512
+        },
         "contactPoint": { "@type": "ContactPoint", "email": "developer@ondevice-ai.app", "contactType": "customer support" }
     }
     </script>
@@ -331,31 +355,32 @@
                     <div class="hero-text">
                         <h1>
                             <span class="hero-title-line1">On Device AI is</span>
-                            <span class="hero-title-line2">                            <span class="hero-title-prefix">your </span><span id="rotating-text" class="hero-title-phrase gradient-private">Private Local AI Workspace.</span><span class="type-cursor">|</span></span>
+                            <span class="hero-title-line2"><span class="hero-title-prefix">your </span><span class="hero-title-phrase">private AI workspace.</span></span>
                         </h1>
                         <p class="hero-subtitle">Chat, voice, listening, and research for iPhone, iPad, Mac, and Apple Vision Pro.</p>
                         <p class="hero-description">Stop sending your private files, transcripts, and daily work to remote servers by default. Ask questions, organize PDFs, record speaker-labeled meetings, and turn documents and feeds into a listening queue you can take with you. Fast, offline-ready, and private by design.</p>
                         <div class="hero-badges">
                             <span class="hero-badge">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <circle cx="12" cy="12" r="3" />
-                                    <path
-                                        d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                                    <line x1="12" y1="22.08" x2="12" y2="12" />
                                 </svg>
                                 200+ Local Models
                             </span>
                             <span class="hero-badge">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                                    <circle cx="9" cy="7" r="4" />
-                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                    <polyline points="7 10 12 15 17 10" />
+                                    <line x1="12" y1="15" x2="12" y2="3" />
                                 </svg>
                                 Free Custom Imports
                             </span>
                             <span class="hero-badge">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                                    <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                    <line x1="12" y1="19" x2="12" y2="23" />
                                 </svg>
                                 AI Voice Notes
                             </span>
@@ -370,23 +395,23 @@
                         </div>
                         <div class="hero-cta">
                             <a href="https://apps.apple.com/app/id6497060890" class="store-badge-cta" aria-label="Download on the App Store">
-                                <img src="images/app-store-badge.svg" alt="Download on the App Store">
+                                <img src="images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40">
                             </a>
                             <a href="docs/getting-started.html" class="btn-secondary">Start with local AI →</a>
                         </div>
-                        <p class="hero-platforms">200+ local models · No account · No analytics · Works offline after model download</p>
+                        <p class="hero-platforms">200+ local models · No account · No analytics · Offline after model download</p>
                     </div>
                     <div class="hero-visual layered-ecosystem" role="group"
                         aria-label="App screenshots - tap to bring to front">
                         <div class="device-mockup mockup-mac" tabindex="0" role="button" aria-label="Mac screenshot">
-                            <img src="images/screenshorts/mac_aichat_subagent_result.webp" alt="On Device AI Mac Chat">
+                            <img src="images/screenshots/mac_aichat_subagent_result.webp" alt="On Device AI Mac Chat" width="2100" height="1490">
                         </div>
                         <div class="device-mockup mockup-iphone" tabindex="0" role="button"
                             aria-label="iPhone screenshot">
-                            <img src="images/screenshorts/iphone_voicenote.webp" alt="On Device AI iPhone Voice Note">
+                            <img src="images/screenshots/iphone_voicenote.webp" alt="On Device AI iPhone Voice Note" width="1206" height="2622">
                         </div>
                         <div class="device-mockup mockup-ipad" tabindex="0" role="button" aria-label="iPad screenshot">
-                            <img src="images/screenshorts/ipad_knowledge_library.webp" alt="On Device AI iPad Library">
+                            <img src="images/screenshots/ipad_knowledge_library.webp" alt="On Device AI iPad Library" width="2360" height="1640">
                         </div>
                         <div class="floating-badge badge-ai" style="top: 15%; right: -20px; z-index: 3;">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -446,6 +471,18 @@
                         <div class="why-card-content">
                             <h3>Record And Summarize Meetings</h3>
                             <p>Transcribe audio locally, label speakers, and turn recordings into notes and action items.</p>
+                        </div>
+                    </a>
+                    <a class="why-card glass-card" href="docs/voice-typing.html">
+                        <div class="why-card-content">
+                            <h3>Type With Your Voice Anywhere</h3>
+                            <p>Dictate into any app with the keyboard on iPhone and iPad or the input method on Mac, with transcription running locally.</p>
+                        </div>
+                    </a>
+                    <a class="why-card glass-card" href="news/mcp-servers-and-ai-skills-on-device.html">
+                        <div class="why-card-content">
+                            <h3>Connect Tools And Agents</h3>
+                            <p>Add MCP servers and installable skills, or let the browser agent work through a website for you. Tools stay opt-in, and you approve what runs.</p>
                         </div>
                     </a>
                     <a class="why-card glass-card" href="use-cases/multi-agent-ai-local-device.html">
@@ -530,7 +567,7 @@
                         </div>
                         <div class="why-card-content">
                             <h3>200+ Local Models &amp; 19+ Cloud Providers</h3>
-                            <p>Run Llama, DeepSeek, and Gemma directly on your device with GGUF and MLX engines. When a task needs an online model, configure an optional provider such as OpenAI or Anthropic.</p>
+                            <p>Run Llama, DeepSeek, and Gemma locally on Apple Silicon with GGUF and MLX engines. When a task needs an online model, configure an optional provider such as OpenAI or Anthropic.</p>
                         </div>
                     </div>
                     <div class="why-card glass-card">
@@ -556,7 +593,7 @@
                         </div>
                         <div class="why-card-content">
                             <h3>Knowledge Libraries</h3>
-                            <p>Your documents, your memory. Import PDFs and notes to create focused contexts. The AI retrieves answers securely locally.</p>
+                            <p>Import PDFs and notes into focused project libraries. AI Chat answers from the documents you choose, with local retrieval on Apple hardware.</p>
                         </div>
                     </div>
                     <div class="why-card glass-card why-span-2">
@@ -568,8 +605,8 @@
                             </svg>
                         </div>
                         <div class="why-card-content">
-                            <h3>Pure Native Ecosystem</h3>
-                            <p>A unified native app optimized for macOS, iOS, iPadOS, and visionOS. Turn your Mac into a private local inference server to run heavy models, then access it securely from your iPhone. No sluggish web wrappers or Electron bloat, just responsive, GPU-accelerated Swift code.</p>
+                            <h3>Native on Every Apple Device</h3>
+                            <p>One native Swift app for macOS, iOS, iPadOS, and visionOS, built on Apple Silicon acceleration. Turn your Mac into a local inference server for larger models, then connect to it from your iPhone or iPad.</p>
                         </div>
                     </div>
                 </div>
@@ -588,23 +625,25 @@
                     <div class="feature-row reveal">
                         <div class="feature-visual interactive-stack" title="Click to swap images" tabindex="0"
                             role="button">
-                            <img src="images/screenshorts/mac_aichat_subagent_setting.webp"
+                            <img src="images/screenshots/mac_aichat_subagent_setting.webp"
                                 class="feature-img feature-img-bg" alt="Chat Flows participant setup on Mac"
-                                loading="lazy">
-                            <img src="images/screenshorts/mac_aichat_subagent_result.webp"
+                                loading="lazy" width="2100" height="1488">
+                            <img src="images/screenshots/mac_aichat_subagent_result.webp"
                                 class="feature-img feature-img-fg floating-device"
-                                alt="Chat Flows multi-agent result on Mac" loading="lazy">
+                                alt="Chat Flows multi-agent result on Mac" loading="lazy" width="2100" height="1490">
                         </div>
                         <div class="feature-content">
                             <h3>Subagents &amp; Workflow Automation</h3>
                             <p>Multiply your productivity. Deploy specialized agents (e.g., Researcher, Analyst, Writer)
-                                that consult each other to tackle complex projects simultaneously across your devices.
+                                that consult each other to tackle complex projects simultaneously across Mac, iPhone, and iPad.
                             </p>
-                            <a href="docs/chat-flows.html" class="feature-link">Learn more <svg width="16" height="16"
-                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                            <div class="feature-links">
+                                <a href="docs/chat-flows.html" class="feature-link">Learn more <svg width="16" height="16"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
 
@@ -612,23 +651,32 @@
                     <div class="feature-row row-reverse reveal">
                         <div class="feature-visual interactive-stack mac-with-iphone" title="Click to swap images"
                             tabindex="0" role="button">
-                            <img src="images/screenshorts/mac_voice_note.webp"
+                            <img src="images/screenshots/mac_voice_note.webp"
                                 class="feature-img feature-img-bg shadow-sm" alt="Voice note recording screen on Mac"
-                                loading="lazy">
-                            <img src="images/screenshorts/iphone_voicenote.webp"
+                                loading="lazy" width="2100" height="1488">
+                            <img src="images/screenshots/iphone_voicenote.webp"
                                 class="feature-img feature-img-fg floating-device shadow-lg"
-                                alt="Voice note transcription and diarization on iPhone" loading="lazy">
+                                alt="Voice note transcription and diarization on iPhone" loading="lazy" width="1206" height="2622">
                         </div>
                         <div class="feature-content">
                             <h3>Voice Notes &amp; Transcription</h3>
-                            <p>Record or import audio to transcribe and summarize meetings directly on your device.
-                                Local speaker identification (diarization) automatically labels who said what,
-                                giving you clean minutes without sending confidential audio to the cloud.</p>
-                            <a href="docs/voice-notes.html" class="feature-link">Learn more <svg width="16" height="16"
-                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                            <p>Record or import audio to transcribe and summarize meetings locally.
+                                Speaker identification (diarization) automatically labels who said what,
+                                giving you clean minutes without sending confidential audio to the cloud.
+                                Voice Typing brings the same local transcription to any app through the keyboard
+                                on iPhone and iPad and the input method on Mac.</p>
+                            <div class="feature-links">
+                                <a href="docs/voice-notes.html" class="feature-link">Learn more <svg width="16" height="16"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                                <a href="docs/voice-typing.html" class="feature-link">Voice Typing <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
 
@@ -636,23 +684,32 @@
                     <div class="feature-row reveal">
                         <div class="feature-visual interactive-stack" title="Click to swap images" tabindex="0"
                             role="button">
-                            <img src="images/screenshorts/mac_aichat_webswearch_result.webp"
+                            <img src="images/screenshots/mac_aichat_websearch_result.webp"
                                 class="feature-img feature-img-bg shadow-sm"
-                                alt="Web search answer with cited results on Mac" loading="lazy">
-                            <img src="images/screenshorts/ipad_websearch_toolcalling.webp"
+                                alt="Web search answer with cited results on Mac" loading="lazy" width="2100" height="1488">
+                            <img src="images/screenshots/ipad_websearch_toolcalling.webp"
                                 class="feature-img feature-img-fg floating-device shadow-lg"
-                                alt="Tool calling web search workflow on iPad" loading="lazy">
+                                alt="Tool calling web search workflow on iPad" loading="lazy" width="2360" height="1640">
                         </div>
                         <div class="feature-content">
                             <h3>AI Search &amp; Tools</h3>
                             <p>Ask research questions, get cited answers, and save useful search results to a Knowledge
                                 Library for later. Tool calling also lets compatible models use search, page fetch,
-                                calculator, memory, and other enabled tools.</p>
-                            <a href="docs/web-search.html" class="feature-link">Learn more <svg width="16" height="16"
-                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                                calculator, memory, and other enabled tools. The browser agent can open real websites
+                                and fill forms for you, and you can connect remote MCP servers and installable skills,
+                                with each tool opt-in and actions approved by you.</p>
+                            <div class="feature-links">
+                                <a href="docs/web-search.html" class="feature-link">Learn more <svg width="16" height="16"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                                <a href="news/mcp-servers-and-ai-skills-on-device.html" class="feature-link">MCP &amp; Skills <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
 
@@ -660,28 +717,31 @@
                     <div class="feature-row row-reverse reveal">
                         <div class="feature-visual stacked-macs interactive-stack" title="Click to swap images"
                             tabindex="0" role="button">
-                            <img src="images/screenshorts/mac_tts.webp" class="feature-img feature-img-bg shadow-sm"
-                                alt="Text to speech playback controls on Mac" loading="lazy">
-                            <img src="images/screenshorts/mac_tts_history.webp"
+                            <img src="images/screenshots/mac_tts.webp" class="feature-img feature-img-bg shadow-sm"
+                                alt="Text to speech playback controls on Mac" loading="lazy" width="1724" height="1686">
+                            <img src="images/screenshots/mac_tts_history.webp"
                                 class="feature-img feature-img-fg shadow-lg floating-device"
-                                alt="Text to speech history screen on Mac" loading="lazy">
+                                alt="Text to speech history screen on Mac" loading="lazy" width="1712" height="1488">
                         </div>
                         <div class="feature-content">
                             <h3>Professional Text-to-Speech</h3>
                             <p>Turn text, documents, or a passage captured from an image into natural speech. Apple
-                                voices, Kokoro, and other on-device engines generate expressive audio locally, with
-                                no external server requests or bandwidth limits. For queued playback, the Listen
+                                voices, Kokoro, and other local engines generate expressive audio offline, with
+                                no external server requests or bandwidth limits. Voice cloning engines can speak in a
+                                voice from your own reference audio. For queued playback, the Listen
                                 Library keeps PDFs, articles, scanned books, and RSS feeds in one Up Next list.</p>
-                            <a href="docs/text-to-speech.html" class="feature-link">Learn more <svg width="16"
-                                    height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
-                            <a href="docs/listen-library.html" class="feature-link">Listen Library <svg width="16"
-                                    height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                            <div class="feature-links">
+                                <a href="docs/text-to-speech.html" class="feature-link">Learn more <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                                <a href="docs/listen-library.html" class="feature-link">Listen Library <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
 
@@ -689,11 +749,11 @@
                     <div class="feature-row reveal">
                         <div class="feature-visual stacked-iphones interactive-stack" title="Click to swap images"
                             tabindex="0" role="button">
-                            <img src="images/screenshorts/iphone_rss_feeds.webp"
+                            <img src="images/screenshots/iphone_rss_feeds.webp"
                                 class="feature-img feature-img-bg shadow-sm"
                                 alt="RSS feed articles ready to read or play on iPhone" loading="lazy"
                                 width="1206" height="2622">
-                            <img src="images/screenshorts/iphone_rss_feeds_reader.webp"
+                            <img src="images/screenshots/iphone_rss_feeds_reader.webp"
                                 class="feature-img feature-img-fg shadow-lg floating-device"
                                 alt="RSS article reader with sentence highlighting and playback controls on iPhone"
                                 loading="lazy" width="1206" height="2622">
@@ -702,17 +762,19 @@
                             <h3>Turn Feeds Into a Listening Queue</h3>
                             <p>Follow RSS, Atom, and JSON feeds, filter new articles, and add what matters to Up Next.
                                 Read along with sentence highlighting or keep listening through the shared player,
-                                with article processing and narration handled on your device.</p>
-                            <a href="docs/rss-feeds.html" class="feature-link">Explore RSS Feeds <svg width="16"
-                                    height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
-                            <a href="docs/listen-library.html" class="feature-link">See Listen Library <svg width="16"
-                                    height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                                with article processing and narration handled locally.</p>
+                            <div class="feature-links">
+                                <a href="docs/rss-feeds.html" class="feature-link">Explore RSS Feeds <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                                <a href="docs/listen-library.html" class="feature-link">See Listen Library <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
 
@@ -720,26 +782,34 @@
                     <div class="feature-row row-reverse reveal">
                         <div class="feature-visual stacked-macs interactive-stack" title="Click to swap images"
                             tabindex="0" role="button">
-                            <img src="images/screenshorts/mac_knowledge_analyse_files.webp"
+                            <img src="images/screenshots/mac_knowledge_analyse_files.webp"
                                 class="feature-img feature-img-bg shadow-sm"
-                                alt="Knowledge Library file analysis view on Mac" loading="lazy">
-                            <img src="images/screenshorts/mac_knowledge_aichat_use.webp"
+                                alt="Knowledge Library file analysis view on Mac" loading="lazy" width="2100" height="1490">
+                            <img src="images/screenshots/mac_knowledge_aichat_use.webp"
                                 class="feature-img feature-img-fg shadow-lg floating-device"
-                                alt="Knowledge Library AI Chat" loading="lazy">
+                                alt="Knowledge Library AI Chat" loading="lazy" width="2100" height="1490">
                         </div>
                         <div class="feature-content">
                             <h3>Knowledge Libraries, Notes &amp; Files</h3>
                             <p>Collect PDFs, notes, transcripts, saved searches, images, and web captures in project
-                                libraries. Then ask AI Chat questions based on the material you chose.</p>
-                            <a href="docs/knowledge-libraries.html" class="feature-link">Learn more <svg width="16"
-                                    height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg></a>
+                                libraries. Then ask AI Chat questions based on the material you chose. Share a library
+                                as a password-protected Knowledge Pack, and export transcripts, chats, and libraries
+                                whenever you want.</p>
+                            <div class="feature-links">
+                                <a href="docs/knowledge-libraries.html" class="feature-link">Learn more <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                                <a href="news/encrypted-knowledge-pack-private-sharing.html" class="feature-link">Knowledge Pack <svg width="16"
+                                        height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="5" y1="12" x2="19" y2="12" />
+                                        <polyline points="12 5 19 12 12 19" />
+                                    </svg></a>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
             </div>
         </section>
 
@@ -757,7 +827,7 @@
                         <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                             <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
                         </svg>
-                        <h3>Traditional Cloud AI</h3>
+                        <h3>Cloud-First AI</h3>
                         <div class="workflow">
                             <div class="workflow-step">
                                 <span class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -800,21 +870,21 @@
                                     <line x1="18" y1="6" x2="6" y2="18" />
                                     <line x1="6" y1="6" x2="18" y2="18" />
                                 </svg>
-                                Privacy risk: data leaves your device
+                                Prompts and files are processed on a remote server
                             </li>
                             <li>
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18" />
                                     <line x1="6" y1="6" x2="18" y2="18" />
                                 </svg>
-                                Limited control over your data
+                                Data handling follows the provider's policy
                             </li>
                             <li>
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <line x1="18" y1="6" x2="6" y2="18" />
                                     <line x1="6" y1="6" x2="18" y2="18" />
                                 </svg>
-                                Internet connection required
+                                Needs an internet connection
                             </li>
                         </ul>
                     </div>
@@ -856,7 +926,7 @@
                                         stroke-width="2">
                                         <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
                                     </svg></span>
-                                <span class="step-text">Instant Response</span>
+                                <span class="step-text">Response on Device</span>
                             </div>
                         </div>
                         <ul class="comparison-points">
@@ -864,22 +934,59 @@
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
-                                Private by default: local data stays on your device
+                                Local workflows keep your data on your device
                             </li>
                             <li>
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
-                                Fully customizable models and roles
+                                Choose your own models and roles
                             </li>
                             <li>
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
-                                Works completely offline
+                                Core features work offline after a model download
                             </li>
                         </ul>
                     </div>
+                </div>
+
+                <!-- Deep-Dive Comparison Table -->
+                <div class="comparison-table-wrap glass-card" style="margin-bottom: 64px;">
+                    <table class="comparison-table">
+                        <caption>Local workflows compared with optional cloud providers in On Device AI</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Workflow aspect</th>
+                                <th scope="col">Local Mode (Default)</th>
+                                <th scope="col">Optional Cloud Providers</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Where processing runs</th>
+                                <td>Locally on Apple Silicon via llama.cpp (GGUF) or MLX</td>
+                                <td>Third-party provider endpoint you explicitly configure</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Account &amp; telemetry</th>
+                                <td>No account required; zero analytics or telemetry</td>
+                                <td>Subject to the configured third-party provider's terms</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Offline availability</th>
+                                <td>Works offline after downloading a compatible model</td>
+                                <td>Requires an active internet connection</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Best fit</th>
+                                <td>Private notes, PDFs, meeting transcripts, everyday chat, and listening</td>
+                                <td>Opt-in tasks where you want remote frontier reasoning</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="comparison-table-note">Comparing private local chat with cloud assistants? Read the <a href="use-cases/private-chatgpt-alternative-iphone-mac.html">Private ChatGPT Alternative guide</a>.</p>
                 </div>
 
                 <!-- Deep-Dive Privacy Features & Data-Flow Visual -->
@@ -887,8 +994,8 @@
                 <div id="privacy" style="position: relative; top: -100px;"></div>
                 <div class="privacy-content" style="border-top: 1px solid var(--border-light); padding-top: 80px;">
                     <div class="privacy-text">
-                        <h3>Secure by Design</h3>
-                        <p>All processing stays within your physical hardware boundary. No accounts, no telemetry, and zero third-party tracking.</p>
+                        <h3>Private by Design</h3>
+                        <p>With a local model, processing stays on your hardware. No account, no analytics, and no telemetry.</p>
                         <ul class="privacy-benefits">
                             <li>
                                 <div class="benefit-icon">
@@ -897,8 +1004,8 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <h4>Zero Data Leakage</h4>
-                                    <p>Your conversations, documents, and voice recordings never leave your device during AI processing.</p>
+                                    <h4>Local Processing</h4>
+                                    <p>With a local model, your conversations, documents, and recordings stay local during inference.</p>
                                 </div>
                             </li>
                             <li>
@@ -909,8 +1016,8 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <h4>Complete Anonymity</h4>
-                                    <p>No accounts required, no telemetry, no usage tracking. You own your data completely.</p>
+                                    <h4>No Account Needed</h4>
+                                    <p>Local use needs no sign-up, and the app has no analytics or usage tracking.</p>
                                 </div>
                             </li>
                             <li>
@@ -924,7 +1031,7 @@
                                 </div>
                                 <div>
                                     <h4>Offline First</h4>
-                                    <p>Core features work without internet. Cloud providers are optional and require your explicit consent.</p>
+                                    <p>Core features work without internet after a model download. Cloud providers stay off until you configure them.</p>
                                 </div>
                             </li>
                         </ul>
@@ -935,13 +1042,15 @@
                             <div class="flow-node node-input">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                                    <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                    <line x1="12" y1="19" x2="12" y2="23" />
                                 </svg>
                                 Voice Input (STT)
                             </div>
                             <div class="flow-node node-process">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <circle cx="12" cy="12" r="3" />
-                                    <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42" />
+                                    <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
                                 </svg>
                                 Local AI Processing
                             </div>
@@ -960,10 +1069,10 @@
                             <div class="blocked-indicator">
                                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
                                 </svg>
-                                External Blocked
+                                Stays on Device
                             </div>
                         </div>
                     </div>
@@ -980,8 +1089,8 @@
                     <p>Immerse yourself in your AI workflows with breathtaking native visionOS support.</p>
                 </div>
                 <div class="vision-banner reveal">
-                    <img src="images/screenshorts/visionos_websearch_call.webp" class="feature-img-shadow"
-                        alt="Web search tool calling interface on Apple Vision Pro" loading="lazy">
+                    <img src="images/screenshots/visionos_websearch_call.webp" class="feature-img-shadow"
+                        alt="Web search tool calling interface on Apple Vision Pro" loading="lazy" width="3840" height="2160">
                 </div>
             </div>
         </section>
@@ -1032,7 +1141,7 @@
                         <ul>
                             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Maximum performance &amp; large context</li>
+                                </svg> Room for larger models and longer context</li>
                             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg> Menu bar &amp; global hotkeys</li>
@@ -1078,7 +1187,7 @@
                 </div>
                 <div class="platforms-cta">
                     <a href="https://apps.apple.com/app/id6497060890" class="store-badge-cta" aria-label="Download on the App Store">
-                        <img src="images/app-store-badge.svg" alt="Download on the App Store">
+                        <img src="images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40">
                     </a>
                     <p class="cta-note">Free download · No ads · Privacy first</p>
                 </div>
@@ -1093,7 +1202,7 @@
                 </div>
                 <div class="faq-list">
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What is On Device AI and how does it work?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1102,14 +1211,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">On Device AI runs 200+ language models (Llama 3, Gemma 3, Qwen
-                                3, DeepSeek, Phi-4, Mistral) directly on your iPhone, iPad, Mac, or Vision Pro using
-                                GGUF and MLX inference engines. All processing happens on your device with zero data
-                                collection. No internet required for core features.</div>
+                            <div class="faq-answer-inner">On Device AI runs 200+ language models (Llama 3, Gemma 3, Qwen 3, DeepSeek, Phi-4, Mistral) directly on your iPhone, iPad, Mac, or Vision Pro using GGUF and MLX inference engines. With a local model, processing happens on your device and the app collects no analytics. Core features work offline after a model download.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Can On Device AI work completely offline?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1125,7 +1231,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What AI models are supported?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1141,7 +1247,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             How do multi-agent AI teams work?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1157,7 +1263,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What devices are compatible?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1166,13 +1272,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">iPhone 14 and newer, iPad mini 7th gen and newer, iPad Air 5th
-                                gen and newer, iPad Pro 3rd gen and newer, iPad 11th gen and newer, all Apple Silicon
-                                Macs, and Apple Vision Pro. Devices with 6GB+ RAM provide optimal performance.</div>
+                            <div class="faq-answer-inner">iPhone 14 and newer, iPad mini 7th gen and newer, iPad Air 5th gen and newer, iPad Pro 3rd gen and newer, iPad 11th gen and newer, all Apple Silicon Macs, and Apple Vision Pro. Larger models need more memory, so the models you can run depend on your device.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Can I connect cloud AI providers?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1188,7 +1292,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What are Knowledge Libraries?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1203,7 +1307,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What is the Listen Library in On Device AI?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1220,7 +1324,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What is App Help?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1235,7 +1339,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Which languages does On Device AI support?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1250,7 +1354,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Does On Device AI support vision models?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1259,13 +1363,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">Yes. Local vision models using both MLX and GGUF engines, plus
-                                cloud vision APIs as opt-in. Analyze photos, screenshots, diagrams, and documents with
-                                OCR text extraction, all processed on your device.</div>
+                            <div class="faq-answer-inner">Yes. Local vision models run on both MLX and GGUF engines, and cloud vision APIs are available as an opt-in. Analyze photos, screenshots, diagrams, and documents with OCR text extraction; with a local model, images are processed on your device.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Is On Device AI more private than ChatGPT?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1274,15 +1376,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">Yes. ChatGPT sends your data to OpenAI's servers for
-                                processing. On Device AI runs models directly on your hardware. No data collection, no
-                                accounts, no analytics, no telemetry. Your conversations never leave your device during
-                                local processing. Cloud-first assistants can offer stronger frontier reasoning, while
-                                On Device AI prioritizes local control and offline workflows.</div>
+                            <div class="faq-answer-inner">For local workflows, yes. On Device AI runs models directly on your hardware, so your prompts and files are processed on your device instead of a remote server. Local use needs no account, and the app has no analytics or telemetry. Cloud-first assistants can offer stronger frontier reasoning, while On Device AI prioritizes local control and offline workflows.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What private AI app can I run on Mac?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1298,7 +1396,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Can it transcribe audio with speaker identification?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1307,14 +1405,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">Yes. Voice transcription includes speaker diarization, which
-                                identifies who said what during meetings, interviews, and conversations. It runs
-                                on-device using a Whisper-based speech-to-text engine. No audio is sent externally.
-                            </div>
+                            <div class="faq-answer-inner">Yes. Voice transcription includes speaker diarization, which identifies who said what during meetings, interviews, and conversations. It runs on your device with a choice of speech engines, including Whisper, Apple Speech, Parakeet, Qwen3-ASR, and MOSS Transcribe. No audio is sent externally.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Does On Device AI have text-to-speech?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1323,15 +1418,11 @@
                             </svg>
                         </button>
                         <div class="faq-answer">
-                            <div class="faq-answer-inner">Yes. On Device AI offers three on-device text-to-speech
-                                engines: Apple Voices for built-in, multilingual speech; Kokoro TTS for neural speech
-                                after a one-time download; and PocketTTS for low-latency English speech with Pro. Use
-                                them to read PDFs, articles, or AI responses aloud without an internet connection. See
-                                the <a href="docs/text-to-speech.html">text-to-speech guide</a> for details.</div>
+                            <div class="faq-answer-inner">Yes. On Device AI includes on-device text-to-speech engines: Apple Voices for built-in, multilingual speech; Kokoro TTS for neural speech after a one-time download; and PocketTTS for low-latency English speech with Pro. Voice cloning engines such as Qwen3-TTS, CosyVoice 3, and VibeVoice can speak in a voice from your own reference audio, depending on your device and Pro. Use them to read PDFs, articles, or AI responses aloud without an internet connection. See the <a href="docs/text-to-speech.html">text-to-speech guide</a> for details.</div>
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             What is the difference between GGUF and MLX models?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1347,7 +1438,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             Is there a local AI that works with Discord, Slack, and Telegram?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1362,7 +1453,7 @@
                         </div>
                     </div>
                     <div class="faq-item">
-                        <button class="faq-question">
+                        <button type="button" class="faq-question" aria-expanded="false">
                             How much does On Device AI cost?
                             <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
@@ -1389,7 +1480,7 @@
                 </div>
                 <div class="reviews-grid">
                     <article class="review-card glass-card">
-                        <p class="review-text">&ldquo;The fact that you can run AI models locally, with this much precision and functionality, is mind-blowing.&rdquo;</p>
+                        <blockquote class="review-text">&ldquo;The fact that you can run AI models locally, with this much precision and functionality, is mind-blowing.&rdquo;</blockquote>
                         <div class="review-author">
                             <div class="author-info">
                                 <h3>beats1393</h3>
@@ -1399,7 +1490,7 @@
                         </div>
                     </article>
                     <article class="review-card glass-card">
-                        <p class="review-text">&ldquo;Having access to LLMs offline, when Wi-Fi connectivity isn’t available, is a much appreciated gift.&rdquo;</p>
+                        <blockquote class="review-text">&ldquo;Having access to LLMs offline, when Wi-Fi connectivity isn’t available, is a much appreciated gift.&rdquo;</blockquote>
                         <div class="review-author">
                             <div class="author-info">
                                 <h3>sjm49</h3>
@@ -1409,7 +1500,7 @@
                         </div>
                     </article>
                     <article class="review-card glass-card">
-                        <p class="review-text">&ldquo;The ability to make a Shortcut that allows for running an LLM in the background is great.&rdquo;</p>
+                        <blockquote class="review-text">&ldquo;The ability to make a Shortcut that allows for running an LLM in the background is great.&rdquo;</blockquote>
                         <div class="review-author">
                             <div class="author-info">
                                 <h3>MemeMaster’s Play</h3>
@@ -1418,6 +1509,45 @@
                             <a href="https://apps.apple.com/app/id6497060890" target="_blank" rel="noopener noreferrer" class="review-platform-link">View on App Store</a>
                         </div>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ RECENT GUIDES & COMPARISONS ============ -->
+        <section id="guides" class="guides-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Recent <span class="highlight">Guides &amp; Comparisons</span></h2>
+                    <p>Practical deep dives on small offline models, transcription privacy, browser automation, and portable exports.</p>
+                </div>
+                <div class="guides-grid">
+                    <a class="why-card glass-card" href="news/character-ai-bankruptcy-auction-local-ai-privacy.html">
+                        <div class="why-card-content">
+                            <h3>Why We Never Store Your AI Chats on a Server</h3>
+                            <p>What Character.AI's bankruptcy auction teaches every AI user, and how On Device AI keeps chats, Assistants, and notes on your own hardware.</p>
+                        </div>
+                    </a>
+                    <a class="why-card glass-card" href="news/small-local-llm-iphone-what-3b-models-can-do.html">
+                        <div class="why-card-content">
+                            <h3>What a 3B Local Model Can Do on iPhone</h3>
+                            <p>Real-world guide to 1.2B–4B MLX and GGUF models, offline limits, and Airplane Mode prompt tests.</p>
+                        </div>
+                    </a>
+                    <a class="why-card glass-card" href="news/on-device-ai-vs-macwhisper-superwhisper.html">
+                        <div class="why-card-content">
+                            <h3>Comparing Local Transcription &amp; Dictation Apps</h3>
+                            <p>How an integrated workspace compares with standalone transcribers, dictation tools, and cloud meeting apps.</p>
+                        </div>
+                    </a>
+                    <a class="why-card glass-card" href="news/duck-ai-vs-fully-local-ai-privacy.html">
+                        <div class="why-card-content">
+                            <h3>Anonymous Cloud Proxy vs. Fully Local AI</h3>
+                            <p>Why proxied cloud chat differs from local inference when confidentiality and offline control matter.</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="guides-footer">
+                    <a href="news/" class="feature-link">Browse all articles <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg></a>
                 </div>
             </div>
         </section>
@@ -1449,14 +1579,15 @@
                 <div class="footer-download-container">
                     <div class="footer-download-text">
                         <h3>Start with local AI today</h3>
-                        <p>scan the QR code to download the app from app store</p>
+                        <p class="footer-qr-hint">Scan the QR code to download the app from the App Store.</p>
+                        <p class="footer-mobile-hint">Download free from the App Store for iPhone, iPad, Mac, and Vision Pro.</p>
                     </div>
                     <div class="footer-download-badge-qr">
                         <a href="https://apps.apple.com/app/id6497060890" class="store-badge-footer" aria-label="Download on the App Store">
-                            <img src="images/app-store-badge.svg" alt="Download on the App Store">
+                            <img src="images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40">
                         </a>
                         <div class="footer-qr-box glass-card">
-                            <img src="images/app_download_qr_code.svg" alt="Scan QR Code to Download from App Store" class="footer-qr-code">
+                            <img src="images/app_download_qr_code.svg" alt="Scan QR Code to Download from App Store" class="footer-qr-code" width="500" height="500">
                         </div>
                     </div>
                 </div>
@@ -1477,9 +1608,9 @@
 
     <!-- Anime.js v4 CDN -->
     <script src="https://cdn.jsdelivr.net/npm/animejs@4.0.2/lib/anime.iife.min.js" defer></script>
-    <script src="js/main.js" defer></script>
-    <script src="js/animations.js" defer></script>
-    <script src="js/neural-network.js" defer></script>
+    <script src="js/main.js?v=1.55.0" defer></script>
+    <script src="js/animations.js?v=1.55.0" defer></script>
+    <script src="js/neural-network.js?v=1.55.0" defer></script>
 </body>
 
 </html>

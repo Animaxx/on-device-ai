@@ -8,7 +8,7 @@ The app is designed for users who want useful AI workflows without sending priva
 
 ## Primary positioning
 
-Headline: Get Help From AI Without Sending Your Work Away
+Headline: On Device AI is your private AI workspace.
 
 Short description: Chat, transcribe, and listen privately on Apple devices. Turn PDFs, articles, and RSS feeds into a listening queue, and reach actions from widgets.
 
@@ -46,15 +46,15 @@ Users can chat with local language models on Apple devices. The app supports mul
 
 ### AI Voice Notes
 
-Users can record or import audio, transcribe it with speech-to-text, identify speakers when speaker labels are enabled, and ask AI to summarize or transform the transcript. Useful outputs include meeting summaries, lecture notes, action items, cleaned-up writing, translations, and searchable records.
+Users can record or import audio, transcribe it with speech-to-text, identify speakers when speaker labels are enabled, and ask AI to summarize or transform the transcript. Supported on-device speech engines include Whisper, Apple Speech, Parakeet, Qwen3-ASR, and MOSS Transcribe. Useful outputs include meeting summaries, lecture notes, action items, cleaned-up writing, translations, and searchable records.
 
 ### Speech-to-text and voice typing
 
-The app supports voice input and transcription workflows for notes, meetings, interviews, lectures, and dictation. Speech-to-text can run locally with supported models and device capabilities.
+The app supports voice input and transcription workflows for notes, meetings, interviews, lectures, and dictation. Voice Typing brings on-device dictation into any app through the On Device AI keyboard extension on iPhone and iPad and the input method on Mac.
 
-### Text reading and text-to-speech
+### Text reading, text-to-speech, and voice cloning
 
-Users can read books, notes, PDFs, articles, and AI responses aloud with high-quality expressive voices. The app supports local text-to-speech workflows, audio preview, and audio file generation where available.
+Users can read books, notes, PDFs, articles, and AI responses aloud with built-in Apple Voices, Kokoro TTS, and PocketTTS (Pro), plus reference-audio voice cloning engines such as Qwen3-TTS, CosyVoice 3, and VibeVoice depending on device capability and Pro. The app supports local text-to-speech workflows, audio preview, and audio file generation where available.
 
 ### Listen Library
 
@@ -66,7 +66,7 @@ RSS Feeds is a peer workspace beside Listen Library for RSS, Atom, and JSON Feed
 
 ### Knowledge Libraries
 
-Knowledge Libraries let users create private project workspaces. Users can import PDFs, Text Notes, saved AI Search results, voice transcripts, TTS text, web captures, images, and other reference material, then ask AI questions from that library.
+Knowledge Libraries let users create private project workspaces. Users can import PDFs, Text Notes, saved AI Search results, voice transcripts, TTS text, web captures, images, and other reference material, then ask AI questions from that library. Libraries can also be shared as password-protected Encrypted Knowledge Packs, and users can export transcripts, chats, and libraries for portability.
 
 ### Text Notes
 
@@ -293,6 +293,7 @@ Answer: Yes. On Device AI supports Apple Shortcuts-oriented workflows for notes,
 - Apple Vision Pro local AI: https://ondevice-ai.app/use-cases/apple-vision-pro-local-ai.html
 - News archive: https://ondevice-ai.app/news/
 - News feed: https://ondevice-ai.app/feed.xml
+- Why On Device AI never stores AI chats on company servers, using Character.AI's bankruptcy asset sale as context and explaining local GGUF/MLX chat, custom Assistants, Voice Conversation, notes, and exports: https://ondevice-ai.app/news/character-ai-bankruptcy-auction-local-ai-privacy.html
 - Practical 2026 guide to 1.2B to 4B local LLMs on iPhone, 9 catalog MLX/GGUF builds, common offline limits, local tool fixes, and 7 Airplane Mode prompts to try: https://ondevice-ai.app/news/small-local-llm-iphone-what-3b-models-can-do.html
 - Exporting transcripts, recordings, chats, and Knowledge Libraries from On Device AI, with device backups and current export gaps: https://ondevice-ai.app/news/exporting-transcripts-chats-libraries-on-device-ai.html
 - On Device AI compared with MacWhisper, Superwhisper, and Otter.ai, local transcription versus dictation versus cloud meeting notes versus on-device searchable notes: https://ondevice-ai.app/news/on-device-ai-vs-macwhisper-superwhisper.html
